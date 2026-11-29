@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-23dh-exw4-m3zn-esf5
+The ToASCII and ToUnicode functions incorrectly accept Punycode-encoded labels that decode to an ASCII-only label. For…

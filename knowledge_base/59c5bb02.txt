@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-hdn6-wogf-rhma-chh3
+gorilla/websocket used `math/rand` (cryptographically weak pseudo-random number generator) to generate WebSocket frame…
