@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-4lgi-gd5z-gsxa-lgwf
+Parsing arbitrary HTML which is then rendered using Render can result in an unexpected HTML tree. This can be leveraged…
