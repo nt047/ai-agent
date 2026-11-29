@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ssvn-hhzo-sf25-yxr2
+On Linux, if the target of Root.Chmod is replaced with a symlink while the chmod operation is in progress, Chmod can…
