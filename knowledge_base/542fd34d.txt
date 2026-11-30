@@ -1,0 +1,8 @@
+المصدر: https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html
+
+Reclaiming AI for the Public Good
+<p><em>This essay originally appeared as part of a round table discussion in <a href="https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/">The MIT Press</a>.</em></p>
+<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>
+<p>In 1985, historian Melvin Kranzberg famously wrote that "Technology is neither good nor bad; nor is it neutral." This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded.</p>
+<p>In my book "<a href="https://mitpress.mit.edu/9780262049948/rewiring-democracy/">Rewiring Democracy...</a></p>
+Reclaiming AI for the Public Good - Schneier on Security Schneier on Security Menu Blog Newsletter Books Essays News Talks Academic About Me Search Powered by DuckDuckGo Blog Essays Whole s

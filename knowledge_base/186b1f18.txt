@@ -1,0 +1,6 @@
+المصدر: https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html
+
+ related to public-key cryptography than to symmetric cryptography. I a</p>
+<p>I have no inside knowledge&#8212;annoyingly!&#8212;but here are my thoughts:</p>
+<p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms...</p>
+Will AI Break Cryptography This Week? - Schneier on Security Schneier on Security Menu Blog Newsletter Books Essays News Talks Academic About Me Search Powered by DuckDuckGo Blog Essays Whole site Subscribe Home Blog Will AI Break Cryptography This Week? Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are 

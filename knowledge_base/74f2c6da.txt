@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html
+
+keAI is a Go-based platform that "connects planning, execution, human oversight, evidence, and replay in one auditable workspace." "Use CyberStrikeAI only on systems you own or are explicitly authorized to test," reads a warning message on the GitHub repository's README page. However, that has done little to stop bad actors from weaponizing the tool to automate intrusions at scale and within a short span of time. As recently as last week, cybersecurity agencies from Italy and Switzerla

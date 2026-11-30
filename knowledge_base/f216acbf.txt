@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
+
+easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported
+A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.
+
+The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys.
+
+Anyone who keeps an AWS key in
+easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question 

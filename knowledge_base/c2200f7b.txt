@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/
+
+AI-powered React2Keys campaign steals secrets from 400 organizations
+An automated AI-powered credential theft campaign dubbed "React2Keys" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
+
+core botnet domain, aibigdatausa[.]com, on November 9, temporarily cutting the operator's control. The attackers can push new malware through the boxes' firmware update channel and regain control at any time, it warns. XLab said in its technical report that the investigation started on July 14, when its telemetry flagged a sample called daemon12138. The team went on to track eight accounts registered on bandwidth-sharing platforms over four months. The earliest known samples date to August 

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
+
+the billing data covers the last four card digits, the expiry date, the postal code, and the billing name, address, and phone number. The first alarm was narrower than that. During its investigation, the company found "the breach went beyond the AWS keys," its breach notice says. "NO credit card numbers were obtained," the notice says, and control-panel passwords, REST API keys, dynamic DNS tokens, and account recovery codes and security questions were not taken either. Control-panel p

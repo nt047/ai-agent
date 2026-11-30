@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
+
+or access requires a provider that grants the broker's client administrator scopes. The management plugin includes a proxy that forwards token requests from the login flow to the identity provider, as detailed in the project's security advisory . In the affected versions, that proxy answers callers who never authenticated, adds the broker's stored client secret to requests that lack one, and passes the requested scope through unchanged. An anonymous caller can therefo

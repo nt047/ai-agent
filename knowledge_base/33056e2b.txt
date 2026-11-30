@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
+
+ere's what turned up. ⚡ Threat of the Week Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation — Drupal warned that a "highly critical" security flaw impacting Drupal core has been actively exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulne

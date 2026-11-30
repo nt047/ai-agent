@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html
+
+ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks
+China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.
+
+"The platform and related projects have been permanently removed from open source communities such as GitHub," ThreatBook said in a
+ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a questi
