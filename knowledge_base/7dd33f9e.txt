@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-bgsp-3fvm-tfsq-fqf7
+Covert timing channel in comparison of MD5-hashed password in PostgreSQL authentication allows an attacker to recover…

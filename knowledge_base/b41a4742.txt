@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-7qb2-zqoh-fao3-3jdi
+Incorrect ownership assignment in PostgreSQL ALTER TABLE ALTER TYPE command reassigns ownership of dependent statistics…

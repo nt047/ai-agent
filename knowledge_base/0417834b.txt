@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-256n-yrfu-gmt6-p2vn
+Missing authorization in PostgreSQL logical decoding allows a non-superuser holding REPLICATION privilege to dlopen any…

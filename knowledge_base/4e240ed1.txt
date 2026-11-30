@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-muan-f5jb-n67n-mjaa
+Untrusted data inclusion in PostgreSQL psql COPY may allow a server administrator to elicit execution of data lines as…

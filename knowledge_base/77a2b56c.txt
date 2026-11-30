@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-a5nu-fx73-mvkv-kgzk
+Missing authorization in PostgreSQL DDL commands allows an object creator to achieve denial of service against ALTER…
