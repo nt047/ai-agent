@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html
+
+ This includes Search Maps, Shopping, Flights, Hotels, Translate, and News. When this setting is enabled, a user's history can include search queries, generative AI responses in AI Mode or Ask Maps, recordings and transcripts from Search Live and voice searches, images uploaded to Google Lens, AI Mode, or Google's Try-on tool, places viewed in Google Maps, travels booked with Flights and Hotels, Audio recordings from Translate, and articles read in Google News. The change is

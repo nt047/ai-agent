@@ -1,0 +1,10 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html
+
+Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The vulnerabilities are listed below -
+
+
+  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator
+Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedback!

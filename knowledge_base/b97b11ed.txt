@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
+
+ supports the feature, the kernel copies information from the device into a small buffer on its stack. It uses the length values the device itself provides and does not check them against the buffer size. Because this happens during the automatic scan that runs the moment a device is connected, a locked screen, a logged-out session, or a rule against mounting unknown drives does not stop it. The device is already talking to privileged kernel code before any of those protections ap

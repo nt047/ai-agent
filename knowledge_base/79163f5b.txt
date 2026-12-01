@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+
+Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution
+Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.
+
+The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more
+Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comme

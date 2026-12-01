@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html
+
+erability in TYPO3 CMS that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations. (Fixed in November 2026) The addition of CVE-2026-61500 to the KEV catalog comes nearly two months after VulnCheck revealed that the vulnerability was witnessing active exploitation efforts with an aim to conduct small-scale reconnais

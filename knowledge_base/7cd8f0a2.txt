@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/
+
+German drugstore dm discloses Bazaarvoice customer data breach
+German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/
+
+New Google Authenticator update locks iOS 27 users out of accounts
+A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/
+
+Turnitin confirms student data exposed in education platform breach
+Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]
+Just a moment... Enable JavaScript and cookies to continue

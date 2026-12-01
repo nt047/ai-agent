@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+
+rt of the problem lies a small script that the plugin runs in visitors' browsers to measure each page and report the results to a public AJAX endpoint and then optimize the page. Because the plugin does not validate the reported URLs strictly enough, an attacker can send a crafted report to make the site download content from an attacker-controlled server and save it as a PHP file for subsequent execution. "Two optimization features can be abused this way: CSS background lazy
