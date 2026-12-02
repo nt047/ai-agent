@@ -1,0 +1,7 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html
+
+A Three-Point Plan for AI Regulation
+<p><em>This essay was written with Nathan E. Sanders, and originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan">The Guardian</a>.</em></p>
+<p>This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217; policy agenda: they haven&#8217;t presented a compelling plan around AI.</p>
+<p>This is important, because AI isn&#8217;t just a political issue in itself: it&#8217;s also a primary force behind both the <a href="https://www.theguardian.com/technology/2026/nov/06/ai-disruption-job-quitting">economic disruption</a> and <a href="https://futurism.com/future-society/ai-billionaires-elections-backfiring">political corruption</a> that drove so many voters to the polls.</p>
+<p>As AI companies and their boosters tossed around <a href="https://www.theguardian.com/us-news/ng-interactive/2026/oct/31/e

@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+
+Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys
+A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.
+
+After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs
+Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/fe

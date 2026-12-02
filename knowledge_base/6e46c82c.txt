@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+
+ the virtual machine sends requests with a placeholder header, and a proxy on the host swaps in the real key on the way out. Which destinations receive the real key is decided by the kit, a packaged agent configuration fetched from a registry, a Git reference, or a local folder. Since version 0.43.0, released September 15, approving a kit's credential request writes a binding that records the service and the domains the developer agreed to. That recorded list was never re

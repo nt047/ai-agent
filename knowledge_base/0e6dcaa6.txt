@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/
+
+Fake 2FA and AI apps on Microsoft Store hide backdoors
+Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]
+Just a moment... Enable JavaScript and cookies to continue

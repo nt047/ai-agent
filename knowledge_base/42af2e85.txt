@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+
+lows a machine to load its operating system over the network rather than from a local disk, a routine step when companies set up or reimage servers in bulk. An attacker needs no password, but must reach the machine during the short window while it is network-booting, using oversized error messages that overflow a fixed memory buffer. A crash that stops the machine from booting is the guaranteed result. Running code also requires knowing the target's firmware build. Tiano

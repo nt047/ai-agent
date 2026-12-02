@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/
+
+Docker Sandboxes bug could leak AI API keys via malicious updates
+A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]
+Just a moment... Enable JavaScript and cookies to continue

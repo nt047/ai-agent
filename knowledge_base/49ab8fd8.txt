@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
+
+nts when signs of compromise are detected Require users to update iOS before signing back in Show an in-app warning to people still using vulnerable iOS versions "Over the coming weeks all users running a vulnerable iOS version will be required to update, even if we haven't detected signs of an attack," WhatsApp said. "New account registrations will also require an updated and secure iOS version." The Hacker News has contacted WhatsApp for comment, and we will update the story i

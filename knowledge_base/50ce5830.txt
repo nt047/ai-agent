@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
+
+ The network has been reported to both platforms, which are investigating, according to the company. GitHub had already taken down an earlier wave of about 500 repositories, which went live late last week, along with their accounts. No victim count is established. The figures count lure pages and repositories, not infected machines. Spaces normally host AI demos, but the platform's static option, described in its Spaces documentation , can serve ordinary web pages, so
