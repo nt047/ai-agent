@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html
+
+patched are a number of other critical- and high-severity flaws - CVE-2026-137287 (CVSS score: 9.9) - A privilege escalation vulnerability in the API layer that could allow a low-privileged authenticated remote attacker to gain administrative access to the affected system. CVE-2026-137288 (CVSS score: 9.9) - Multiple command injection vulnerabilities that could allow a low-privileged authenticated attacker with network access to gain unauthorized access to an internal service, all

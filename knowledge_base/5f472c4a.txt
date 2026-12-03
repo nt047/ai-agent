@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html
+
+s. The security release notes list all three under the System component, each rated High. Per their CVE records: CVE-2026-59024 : a logic error in the MPEG-2 decoder that could write outside memory bounds, leading to remote code execution. CVE-2026-59039 : a race condition in IMS that could corrupt memory and lead to remote code execution. CVE-2026-49928 : an integer overflow that could allow code execution, but only from a proximal or adjacent position. The record names no specific compo

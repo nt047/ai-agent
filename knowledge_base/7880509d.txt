@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/
+
+New TZRat Android malware silently livestreams victims’ screens
+A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]
+Just a moment... Enable JavaScript and cookies to continue

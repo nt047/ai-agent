@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html
+
+NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries
+The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.
+
+Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development "a significant threat to
+NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a commen

@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/
+
+AI pentest tool used to breach ISP’s Linux servers, steal customer data
+Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]
+Just a moment... Enable JavaScript and cookies to continue

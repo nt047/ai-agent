@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-21008
+Malicious code in @coinme-security/compliance-sdk-react-native (npm)

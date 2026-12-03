@@ -1,0 +1,10 @@
+المصدر: https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html
+
+HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
+Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.
+
+The vulnerabilities are listed below -
+
+
+  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that
+HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leav

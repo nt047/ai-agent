@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-21016
+Malicious code in coinme-account-management (npm)

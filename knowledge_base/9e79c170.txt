@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/
+
+Autonomous AI attack targeted Perplexity to steal cloud credentials
+Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]
+Just a moment... Enable JavaScript and cookies to continue

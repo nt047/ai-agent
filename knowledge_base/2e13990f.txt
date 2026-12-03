@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-21022
+Malicious code in coinme-kyc-prove (npm)

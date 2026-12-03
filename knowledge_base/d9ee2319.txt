@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html
+
+are , Google , Microsoft , OpenAI and Oracle , backed the government's guidance, urging organizations to adopt the algorithms in NIST's post-quantum cryptography standards and to "accelerate the migration as soon as possible." The two statements do not say which algorithms are affected, which companies disclosed, or what was found. They say frontier AI models from U.S. companies have solved previously unsolved math problems, with implications for the cryptography that pro

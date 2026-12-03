@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-21024
+Malicious code in coinme-transaction-history (npm)

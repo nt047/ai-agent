@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html
+
+Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction
+Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
+
+They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.
+
+Two of them could be
+Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a que
