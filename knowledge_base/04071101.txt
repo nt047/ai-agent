@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
+
+Critical JetBrains TeamCity flaw exploited to hijack build agents
+Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]
+Just a moment... Enable JavaScript and cookies to continue

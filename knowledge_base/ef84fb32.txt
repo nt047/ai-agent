@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html
+
+r STAC1248 (within Crimson Palace), CoughingDown , Obstinate Mogwai, REF5961 , and Worok . Obstinate Mogwai was previously highlighted by Rostelecom's security division Solar in May 2024, detailing an Asia-based advanced persistent threat (APT) group's targeting of a Russian telecom service provider by exploiting a deserialization vulnerability in the ASP.NET VIEWSTATE parameter ( CVE-2020-0688 ) to gain access to the company's Microsoft Exchange Server and copy and exfiltrate data a

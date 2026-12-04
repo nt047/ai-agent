@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
+
+G.SKILL website hacked to distribute malware in software downloads
+The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]
+Just a moment... Enable JavaScript and cookies to continue
