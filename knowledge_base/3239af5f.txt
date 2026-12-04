@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
+
+, and every build ships the same favicon. That includes the English translation and renamed forks such as ScopeWeaver and ARTEX-Pro. About three-quarters of exposed consoles sat on the default port, 8787. Counting those consoles over time shows what the takedown actually did. New consoles per week went from fewer than 10 in August to between 900 and 1,300 a week after the repository came down. About 4,200 consoles were online in the final week of the data 

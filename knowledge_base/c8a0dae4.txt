@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+
+GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
+A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.
+
+Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors
+GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a com

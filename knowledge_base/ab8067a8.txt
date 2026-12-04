@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+
+hority (CA) keys using ECDSA P-256 (secp256r1)," as the announcement puts it. Affected sites need a replacement certificate whose chain contains no P-256 CA key before the deadline, ideally issued under a CA that follows the CNSA 1.0 algorithm suite, Chrome's announcement says. The company has contacted all CAs that use the affected keys, and it has not published a list of them. That leaves operators 101 days. Two further recommendations are separate tasks: moving a site's own

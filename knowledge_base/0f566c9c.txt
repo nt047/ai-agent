@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+
+ backdoor. In all, 104 operator repositories linked to the campaign have been identified. The earliest commands date back to November 2024 and 2,902 distinct files have been requested from victims, most of which are related to government and diplomacy, military and defense, credentials, mailbox data, and information from messaging apps like LINE, Signal, Telegram, and WhatsApp. Targeted nations span five continents, including the U.S., Peru, Brazil, Argentina, Italy, Uganda, Za

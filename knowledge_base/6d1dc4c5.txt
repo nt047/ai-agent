@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
+
+triggered a risk-control policy that blocked the requests and returned a prompt requesting details of the task's running environment. The countermeasure was meant to separate suspicious automated traffic from ordinary use and to improve abuse detection; the details it gathered would be used only for security purposes. From now on, the company said, it would trigger such countermeasures only on conclusive evidence of malicious use, and that "countermeasure information will no lon

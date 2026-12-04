@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/
+
+OpenEMR healthcare software bugs exploited for credential theft
+Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]
+Just a moment... Enable JavaScript and cookies to continue
