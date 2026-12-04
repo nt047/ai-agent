@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/
+
+Fake Meta Ads Manager apps in App Store stole Facebook accounts
+Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: ROOT-APP-NPM-AIKIDO-2026-972994
+AIKIDO-2026-972994 in shell-quote - Patched by Root

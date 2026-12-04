@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
+
+Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been
+Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a

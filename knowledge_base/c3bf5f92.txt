@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html
+
+ a closer look. The threats change every week. Subscribe, and we’ll alert you when each new ThreatsDay Bulletin is out. AI-powered mass credential theft React2Keys Siphons and Stockpiles Credentials via React2Shell An AI-powered campaign called React2Keys has leveraged the React2Shell vulnerability (CVE-2025-55182) to steal over 50,000 credentials from 19,000 Next.js hosts at 400 organizations worldwide. The activity employs an automated discovery pipeline that monitors six public Certi

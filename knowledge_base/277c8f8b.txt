@@ -1,0 +1,5 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html
+
+UK Forced to Admit it Served Apple with a Secret Decryption Order
+<p>We all kind of knew this, but the UK government has been <a href="https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/">forced</a> to admit it:</p>
+<blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href="https://fipr.org/20250721-AppleTCN.pdf?ref=macanorak.com">Technical Capability Notice</a> (TCN). These are secret orders issued under Section 253 of the <a href="https://www.legislation.gov.uk/ukpga/2016/25/contents?ref=macanorak.com">Investigatory Powers Act 2016</a>, which gives the UK government powers to require technology companies to make changes to their services to facilitate the exercise of investigatory powers. Today, the <a href="https://www.gov.uk/government/organisations/investigatory-powers-tribunal?ref=macanorak.com">Investigatory Powers Tribunal</a> has

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
+
+the part of it that records network connections so that stateful rules written with iptables or nftables can act on them. The bug sits in the code that reassembles fragmented IPv6 packets, in net/ipv6/netfilter/nf_conntrack_reasm.c. That code stores the position of one header field in a variable that can only hold values up to 255. A long chain of IPv6 extension headers pushes the field past that limit, the stored position wraps around, and the wrong byte of the packet is overwritten durin

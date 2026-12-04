@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: ROOT-APP-MAVEN-CVE-2026-53404
+CVE-2026-53404 in org.apache.tomcat.embed:tomcat-embed-core - Patched by Root

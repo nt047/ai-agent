@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: ROOT-APP-NPM-CVE-2026-102422
+CVE-2026-102422 in shell-quote - Patched by Root

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
+
+inux) before build 1.9.3.1031 Acronis Backup extension for Plesk (Linux) before build 1.8.12.659 Customers who are on version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix, while a fixed build is being prepared. To downgrade to the previous version, Acronis has provided the command below that can be run with root privileges (for example, with sudo) - rpm -Uvh --oldpackage 'https://dl.acronis.com/u/ci/cpanel/stable/rpm/acronis-backup-cpanel-1.9.3-1031.el7.x86

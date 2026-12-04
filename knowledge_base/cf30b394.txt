@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/
+
+DoorDash discloses data breach caused by AI-powered cyberattack
+DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]
+Just a moment... Enable JavaScript and cookies to continue

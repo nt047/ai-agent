@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html
+
+8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware
+An "active and evolving" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.
+
+The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion
+8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/fe
