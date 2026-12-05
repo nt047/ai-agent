@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/
+
+Mixpanel discloses new security breach impacting customers
+Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]
+Just a moment... Enable JavaScript and cookies to continue

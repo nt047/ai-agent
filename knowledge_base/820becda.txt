@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+
+ncident count. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has gone further: earlier this week, the agency said it had responded to incidents involving these frameworks at federal agencies, state and local governments, and critical infrastructure organizations. An agentic framework is attack software with a planner. The operator sets a goal, and the system splits it into steps, runs the tools, reads the results, and picks the next move, against many targets in 

@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/
+
+Anthropic, OpenAI confirm flaws in cryptography securing the internet
+Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+
+d, with critical systems completing the transition first. They are withholding their methods and exact discovery timelines, restricting access to the findings, and adding safeguards to keep their models from helping build new attacks on widely used cryptography. Until today, the discoverers had not been officially named. In the joint statement , the companies said the U.S. government was referring to their discoveries when it issued its migration warning on Wednesday. That warning cam
