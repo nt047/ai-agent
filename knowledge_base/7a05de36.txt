@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-wtnc-gkii-nvul-ztjf
+- chromium 156.0.8078.129-1

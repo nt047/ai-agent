@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
+
+se areas, the focus is on connecting security capabilities, making better use of intelligence and automation, and maintaining control as digital environments become more complex and autonomous. Read the full report here: https://report.papryon.com/thehackernews-report Formal Verification & Assurance — CertiK CertiK is advancing security and assurance across blockchain, digital assets, and critical software through formal verification, a

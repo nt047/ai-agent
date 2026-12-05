@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-vxht-2xml-7mpx-oovs
+- chromium 156.0.8078.129-1
