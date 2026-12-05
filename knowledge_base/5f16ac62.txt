@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-zhoa-lap5-3bxg-xycv
+- chromium 156.0.8078.129-1

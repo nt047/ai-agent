@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xa7y-qvvy-gxo2-xvaw
+- chromium 156.0.8078.129-1

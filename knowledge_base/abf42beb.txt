@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xfsc-gzsr-4clu-ofkl
+- chromium 156.0.8078.129-1

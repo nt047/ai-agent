@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xbrk-j36f-uilp-d4ms
+An incorrectly placed cast from bytes to int allowed for server-side panic in the AES-GCM packet decoder for…

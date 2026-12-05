@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xliu-ukhu-3346-4mdr
+- chromium 156.0.8078.129-1
