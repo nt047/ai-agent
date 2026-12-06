@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/
+
+FBI urges automated defenses against AI-powered cyberattacks
+The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]
+Just a moment... Enable JavaScript and cookies to continue
