@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+
+ebmail session, in the browser, not on the Exchange server itself, and script running there can read or send mail as the victim. The vendor's documents do not spell out exactly what interaction is needed beyond opening the message. Checking the Mitigation The protection is the same mitigation the company used for CVE-2026-42897, a similar webmail flaw from May, and servers that still have it in place are already protected, according to its security advisory . On servers running the

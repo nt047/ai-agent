@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/patchwork-hackers-target-123.html
+
+ trusted organizational assets to breach additional victims. One such attack has been found to use a legitimate internal incident report related to fiber outages on the network of Zong, a Pakistan-based mobile operator. The company is a wholly owned subsidiary of China Mobile. In nearly all cases, the attacks culminate with the deployment of BADNEWS , a backdoor with information-stealing and file-executing capabilities. It's known to be exclusively used by Patchwork since 2015. Typi

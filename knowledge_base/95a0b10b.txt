@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
+
+Microsoft warns of Exchange Server zero-day exploited in attacks
+On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]
+Just a moment... Enable JavaScript and cookies to continue

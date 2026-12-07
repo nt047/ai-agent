@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
+
+CISA warns of actively exploited Microsoft Azure vulnerability
+The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]
+Just a moment... Enable JavaScript and cookies to continue
