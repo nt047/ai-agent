@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ow4j-vrxv-fz3x-kgcc
+kin-openapi is a Go project for handling OpenAPI files. Prior to 0.146.0, openapi3filter.ValidateResponse passes a nil…

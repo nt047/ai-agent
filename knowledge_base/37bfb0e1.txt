@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-q66e-2eeu-6wgp-5rx2
+kin-openapi is a Go project for handling OpenAPI files. From 0.144.0 until 0.147.0, openapi3filter.ValidationHandler…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-r4hz-gnzc-uiq2-awvb
+RabbitMQ amqp091-go is a Go AMQP 0.9.1 client. Prior to 1.13.0, PlainAuth values defined in auth.go retain passwords as…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-rbb7-u6zz-4abu-ojcv
+kin-openapi is a Go project for handling OpenAPI files. Prior to 0.148.0, the OpenAPI 3.1 validation path passes YAML…

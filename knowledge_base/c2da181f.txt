@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
+
+ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers
+An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]
+Just a moment... Enable JavaScript and cookies to continue

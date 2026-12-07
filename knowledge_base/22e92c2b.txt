@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-qzmt-yo3w-s5uo-wpiu
+Echo is a Go web framework. Prior to 4.16.0 and 5.4.0, Echo's static file handlers can normalize dot segments after…

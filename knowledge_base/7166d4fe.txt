@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-7mze-66yf-dmgg-6ied
+gRPC-Go is the Go language implementation of gRPC. Prior to 1.82.2 and 1.83.2, servers created with xds.NewGRPCServer()…

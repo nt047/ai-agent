@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-tora-vyp2-k3rr-ra2n
+kin-openapi is a Go project for handling OpenAPI files. Prior to 0.145.0, openapi3.Loader can dereference a nil…

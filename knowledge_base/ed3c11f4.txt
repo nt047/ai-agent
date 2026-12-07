@@ -1,0 +1,3 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html
+
+ something online. ismar • December 5, 2026 4:35 AM @Bruce ai am pretty sure you posted this already last Friday MarkH • December 5, 2026 7:20 AM Google Research has its own LLM lab, and has released two cryptography results within the last few days. Both concern 1024-bit RSA. As usual, these haven’t been thoroughly reviewed. 1) Reduced-cost RSA signature forgery for 1024-bit keys, iff the attacker has access to a signing oracle and can control a large number of bits in the signed me
