@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
+
+ll update its assessment as that work continues. The attack ran for about six hours on Saturday, according to application security firm Aikido Security, which first reported it. Two automation accounts, hc-github-team-secure-vault-core and hashibot-web, pushed branches to 12 of the company's GitHub repositories, including those for Vault, Packer, and the Terraform providers for AWS, Google Cloud, and Azure. The branches carried workflow and test code built to read reposito

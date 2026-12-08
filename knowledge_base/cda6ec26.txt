@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html
+
+ as that user." Microsoft has confirmed that exploitation of the vulnerability has been detected in the wild, adding that the mitigation is identical to the one previously released for CVE-2026-42897 , a cross-site scripting (XSS) vulnerability exploited in zero-day attacks and patched in June. It also emphasized that the "emergency mitigation" is not a permanent security update. "It does not protect OWA sessions accessed through Internet Explorer or Microsoft Edge in Internet Explorer m

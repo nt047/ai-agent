@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html
+
+ure was first teased earlier this August, with Meta detailing the use of a device-based machine learning model to alert users of potential scam messages. The model is trained on patterns observed in scam conversations from reports that users have sent to the company. "It performs probabilistic classification based on conversational structure and linguistic signals. No content is automatically reported to WhatsApp, Meta, or any third party," Meta's engineering team said. "If

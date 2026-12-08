@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-21154
+Malicious code in pyparserdecode (PyPI)
