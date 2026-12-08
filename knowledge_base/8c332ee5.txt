@@ -1,0 +1,6 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html
+
+What Apple Knows About Its Users
+<p><a href="https://8rank.ai/game/apple-intelligence-personal-knowledge-graph">Interesting</a>:</p>
+<blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?...</p></blockquote>
+What Apple Knows About Its Users - Schneier on Security Schneier on Security Menu Blog Newsletter Books Essays News Talks Academic About Me Search Powered by DuckDuckGo Blog Essays Whole site Subscribe Home Blog What Ap

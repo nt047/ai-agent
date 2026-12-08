@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/
+
+Texas Workforce Commission down for days amid account hijack reports
+The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing "emergency maintenance." The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]
+Just a moment... Enable JavaScript and cookies to continue

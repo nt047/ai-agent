@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
+
+s - Releasing a 4.13.1 version that's functionally the same as 4.13 but rejects any 4.13 license and accepts new 4.13.1 licenses. Reissuing new license files to all customers. "The Fortra Customer Operations team has already started the process, and our goal is that all customers have received their new 4.13.1 license keys by the end of this week," the company said. Besides urging users to migrate towards 4.13.1 as early as possible, Fortra said it's working to restore access to the 

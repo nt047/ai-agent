@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
+
+intended actions. These attacks can be two types: direct prompt injection, where the adversarial prompt is directly fed as input to the AI tool, or indirect prompt injection , where the prompt is embedded into external content that the system is designed to access, such as emails, documents, or web content, causing it to interpret it as legitimate commands. Indirect prompt injection has been assessed to be generative AI's " greatest security flaw " as it breaks the fundamental 

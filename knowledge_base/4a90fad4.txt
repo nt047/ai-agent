@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html
+
+servers Monitor for suspicious activity on accounts and servers As of its most recent update, posted at 10:17 UTC on Tuesday, the company had not said what caused the incident, whether any customer systems or accounts were compromised, or when virtual machine access would be restored. It is posting incident updates to its status page. The restrictions began on Monday, when the company took its management API offline, saying its team was working on an issue affecting the platform. The dash

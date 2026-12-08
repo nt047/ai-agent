@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+
+esses without also listening on IPv6, and the attacker needs no special permissions, only the ability to run code on the same machine and in the same network namespace. He found the bug on November 6, the fix was merged into the mainline kernel on November 22, and the stable updates followed late last week. The flaw dates to kernel 4.11, released in April 2017, when a cache was added to speed up repeated port binding. The cache did not compare settings such as the bound network d

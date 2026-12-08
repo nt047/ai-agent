@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/
+
+ExtendThemes supply chain attack creates rogue WordPress admins
+A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]
+Just a moment... Enable JavaScript and cookies to continue
