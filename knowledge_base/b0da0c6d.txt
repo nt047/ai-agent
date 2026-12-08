@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-yxff-dfk6-4az4-5ljl
+A vulnerability was determined in llvm llvm-project up to 22.1.6. This impacts the function GCRelocateInst::getBasePtr…

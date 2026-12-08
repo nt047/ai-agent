@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html
+
+ build and deploy, but also easy for an attacker to evade. Because the rule is limited to a specific indicator or behavior, it may catch one part of an intrusion while allowing the attacker to continue using other techniques or systems the rule doesn't cover. Detection evasion isn't the only problem, either. Alert volume forces SOCs to prioritize critical alerts, leaving medium and low-severity alerts lingering in the queue. Knowing this, attackers can chain lower-l

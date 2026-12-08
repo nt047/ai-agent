@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/
+
+Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach
+Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]
+Just a moment... Enable JavaScript and cookies to continue

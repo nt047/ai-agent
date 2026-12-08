@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-oqao-tbmi-6mag-osqt
+Parsing arbitrary HTML can consume excessive CPU time, possibly leading to denial of service.

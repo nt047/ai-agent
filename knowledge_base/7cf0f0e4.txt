@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
+
+HashiCorp GitHub breach exposes keys used to publish software
+Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]
+Just a moment... Enable JavaScript and cookies to continue

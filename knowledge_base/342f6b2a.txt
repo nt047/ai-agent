@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/
+
+Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem
+Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]
+Just a moment... Enable JavaScript and cookies to continue

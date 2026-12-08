@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+
+AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
+An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last."
+
+According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo
+AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedback! F

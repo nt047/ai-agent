@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-4ufx-xsxp-zcw5-lkam
+Parsing an invalid SVCB or HTTPS RR can panic when the size of a parameter value overflows the message buffer.

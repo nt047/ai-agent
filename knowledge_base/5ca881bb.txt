@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-evvs-y32t-jvmx-3gdp
+Previously, DecodeElement would reset the depth counter causing it to never fire; this could lead to stack exhaustion.

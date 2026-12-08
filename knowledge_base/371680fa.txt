@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-hwlq-sema-iofw-qwis
+When using Arm Cortex-M Security Extensions (CMSE), Secure stack

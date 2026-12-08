@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
+
+hange what we consider safe in the first place. Here's what happened. ⚡ Threat of the Week New Microsoft Exchange 0-Day Under Attack — A critical Microsoft Exchange Server spoofing vulnerability (CVE-2026-145693, CVSS score: 9.3) has come under active exploitation, Microsoft has confirmed. "An unauthenticated attacker could send a specially crafted email to an affected Exchange Server mailbox," the tech giant said. "When a user views the message in Outlook on the web, the attacker could

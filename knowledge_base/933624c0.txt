@@ -1,0 +1,7 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html
+
+Privacy Violations in LLMs
+<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...</p></blockquote>
+Privacy Violations in LLMs - Schneier on Security Schneier on Security Menu Blog Newsletter Books Essays News Talks Academic About Me Search Powered by DuckDuckGo Blog Essays Whole site Subscribe Home Blog Privacy Violations in LLMs T

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-nuw7-3hof-t7ya-dwn7
+i18next is an internationalization framework for JavaScript. Prior to version 26.3.4, `deepExtend` in `src/utils.js`…

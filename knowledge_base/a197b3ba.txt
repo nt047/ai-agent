@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-554x-5ycn-wpon-7svs
+(*x509.Certificate).VerifyHostname previously called matchHostnames in a loop over all DNS Subject Alternative Name…

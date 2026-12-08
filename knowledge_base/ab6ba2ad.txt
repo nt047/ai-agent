@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+
+oted that there is no evidence the issue has been exploited in the wild. It impacts the following products - TeamViewer Remote TeamViewer Tensor TeamViewer ONE As a precautionary measure, the company said it has implemented a server-side protection that causes clients running an affected version to only accept connections from partners that have successfully connected to them before. "New connections to these devices will only be possible once they have been updated," it adde

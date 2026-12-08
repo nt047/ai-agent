@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+
+ proprietary encryption class in under six minutes using only tools already present on the host. This is largely due to the attacker leveraging a human-guided LLM agent to rapidly execute commands and improve across each successive intrusion." The attacks have been found to target a U.S. logistics company, a multinational insurance company, and a U.S. insurance company. Although the exact initial exploit vector used in these intrusions has not been directly observed, e

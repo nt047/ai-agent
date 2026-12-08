@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-7epa-c5zw-wwzo-ea6d
+If a trusted template author were to write a <script> tag containing an empty 'type' attribute or a 'type' attribute…
