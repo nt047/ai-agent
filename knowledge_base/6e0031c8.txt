@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
+
+oss Windows Server 2016 through 2025 and a range of Windows 10 and 11 releases. ASP.NET Core and .NET 5 or later are unaffected, and third-party applications built on classic ASP.NET can also be exposed. The researchers demonstrated the flaw on a fresh Windows installation with IIS and ASP.NET enabled, without changing the default website, and their security advisory says it "can be exploited with a single HTTP request." The bug lets specially crafted characters in a request's URL path sli

@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/
+
+Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
+Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]
+Just a moment... Enable JavaScript and cookies to continue

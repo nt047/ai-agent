@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html
+
+Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them
+Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.
+
+Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197
+Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a commen

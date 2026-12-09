@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
+
+n, developing non-cryptographic quantum algorithms, finding flaws in cryptographic implementations, or fixing issues in outdated cipher suites. That said, there is a chance that Claude may block some requests related to the design of new cryptography and mathematical research that overlaps with it, or flag permitted work by mistake. The company intends to refine its safeguards to reduce such false positives. The new safeguards are now live on Claude Opus 5.5, Fable 5.2, and

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RLSA-2026:104683
+Important: python-urwid security update

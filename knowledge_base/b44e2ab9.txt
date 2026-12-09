@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RLSA-2026:109967
+Moderate: iscsi-initiator-utils security update

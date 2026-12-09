@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html
+
+tely. Cloud-hosted ITSM instances have been fixed since November 8. The on-premises releases 2025.3, 2025.4, 2026.1 and 2026.2 each need a patch called the Nov 2026 Security Patch, which, despite the name, was only released yesterday. The same patches close three SQL injection flaws in ITSM, each rated 8.8, which need an authenticated account to exploit. The company said in a security update that it has no evidence any of the flaws it disclosed yesterday have been exploited, and that its other
