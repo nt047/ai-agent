@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+
+assing one through to the host. The design targets code an operator cannot trust, from customer workloads on shared infrastructure to code that AI agents write and run. Three of the four bugs sit in systrap, the default component gVisor uses to intercept those system calls, and the fourth in DirectFS, a default feature that lets the sandbox work on host files directly, the team's technical analysis says. One bug leaves writable memory in place when the setup of a helper thread

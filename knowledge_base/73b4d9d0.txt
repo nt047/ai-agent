@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/
+
+Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
+A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]
+Just a moment... Enable JavaScript and cookies to continue

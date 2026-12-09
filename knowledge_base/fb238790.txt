@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
+
+the end goal of the sustained cyber espionage effort is to collect email from Microsoft Exchange mailboxes, while likely relying on compromised email accounts to send additional phishing emails carrying malware-laced documents. Check Point said the phishing document used by Caspian Raven shares persistence and response-checking techniques with a threat cluster referred to as TAG-110 and UAC-0063 , which is known to overlap with the Russian nation-state hacking group APT28. In 

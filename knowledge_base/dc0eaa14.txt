@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html
+
+industrial protocol functions to modify controller configurations and process values without exploiting vulnerabilities," Dragos said, adding the group "wipes or alters controller program files, locks out operators, overwrites tag values, and manipulates HMI readings." The activity, observed in late July 2026, is said to have involved running TURNTAG against over 300 publicly-accessible CompactLogix PLCs, allowing the threat actors to interfere with the controller configurat

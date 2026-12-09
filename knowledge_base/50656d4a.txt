@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html
+
+le that leads to a datastore, and no single CVSS score captures that path. Boards will increasingly ask what an attacker can actually reach and expect validated attack paths mapped to MITRE ATT&CK as the answer, which leaves security leaders who still report open-vulnerability totals struggling to defend their remediation priorities. 2. Continuous testing becomes the default for hybrid and cloud-native estates When workloads are spun up from inf

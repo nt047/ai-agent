@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/
+
+ClickFix attacks install OpenCode AI agent to steal victim’s data
+A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]
+Just a moment... Enable JavaScript and cookies to continue

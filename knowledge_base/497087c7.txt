@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/
+
+What Social Engineering Attacks in 2026 Taught Us About Identity Security
+Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]
+Just a moment... Enable JavaScript and cookies to continue

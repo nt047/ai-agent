@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+
+ment, and be able to run standard setuid programs. Because the flaw is in glibc itself, distributions built on a different C library, such as Alpine Linux with musl, are not affected unless they also install the vulnerable library. It carries the highest severity score of the four flaws the project disclosed in a set of security advisories , and is credited to Ozgun Kultekin of Wakefield, a company that finds and patches software vulnerabilities. The earliest affected release, glib
