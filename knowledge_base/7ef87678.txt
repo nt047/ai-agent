@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/
+
+Critical NemesIIS Microsoft flaw now widely exploited in attacks
+Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]
+Just a moment... Enable JavaScript and cookies to continue

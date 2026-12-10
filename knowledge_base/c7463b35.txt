@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html
+
+ws a client to send multiple requests in parallel over a single connection, and the module fails to coordinate that parallel work when requests reach a resource that causes the server to look up the hostname associated with the client's IP address. That failure can corrupt the heap, the memory the server uses while it runs. "Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as "Require host" or "HostnameLookups On")

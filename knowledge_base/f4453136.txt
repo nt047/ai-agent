@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+
+F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
+Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.
+
+The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.
+
+"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set
+F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a c

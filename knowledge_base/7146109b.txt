@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html
+
+y. "A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system." Despite the lower CVSS score, Cisco said it has assigned a Security Impact Rating (SIR) of Critical rather than Medium due to the fact that it is a chain of weaknesses that are individually rated at most as Medium severity, but, if combined together, could permit an attacker to escalate their privileges to root.
