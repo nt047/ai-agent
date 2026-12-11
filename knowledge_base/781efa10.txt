@@ -1,0 +1,3 @@
+المصدر: https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
+
+ear after the Canadian government levied a record CAD $176 million fine against the platform for anti-money laundering (AML) violations. Canada’s financial regulators charged that Xeltox/Cryptomus emerged as a frequent conduit for payments originating from Iran in the latter half of 2024, and that it failed to report thousands of transactions linked to sanctions evasion, fraud, ransomware, darknet markets, and child exploitation. A table taken from a 2,000-page “appeal book” filed in August 2026 by Xeltox Enterprises Ltd., contesting a record CAD 

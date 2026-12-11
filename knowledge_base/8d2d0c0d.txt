@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+
+details. The company describes the amount as limited and has not said how many customers are affected. Notices went to each affected organization's designated security contact. An organization that was not contacted had no customer information tied to its account in the review, according to the company. In May, the company acknowledged that some of its internal repositories hold customer information, such as excerpts of support interactions, and promised to notify customers if it found any

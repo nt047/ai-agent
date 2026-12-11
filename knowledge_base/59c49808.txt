@@ -1,0 +1,5 @@
+المصدر: https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
+
+Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name "Enigmoss" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.
+Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model – Krebs on Security Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model December 11, 2026 3 Comments Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now und

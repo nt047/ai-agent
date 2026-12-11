@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+
+e requests are consistent with scanning for the vulnerability, which can expose sensitive server memory to unauthenticated attackers," Ryan Dewhurst said in a statement shared with The Hacker News. "Under certain IIS configurations, the disclosure of cryptographic secrets could also lead to remote code execution." "While we haven't confirmed successful exploitation, we're now seeing evidence of real-world interest in the vulnerability." It's worth noting that while IIS2Bleed can be w

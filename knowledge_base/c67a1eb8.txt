@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+
+Inside Pentera Apps: How an AI Agent Reasons Through an Attack
+Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.
+
+But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.
+
+The investigation was part of a 202-minute assessment by Pentera
+Inside Pentera Apps: How an AI Agent Reasons Through an Attack --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedback! Follow Us On Social Media    

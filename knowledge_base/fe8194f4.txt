@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: GHSA-vwcw-r26r-22cc
+Delegated django CMS administrators can take over superuser accounts

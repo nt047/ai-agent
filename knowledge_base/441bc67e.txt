@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+
+. According to the network security company, attack chains have been found to target exposed Vite dev servers as an entry point to execute arbitrary operating system commands. Upon successful exploitation, the unknown attackers behind the activity conduct system reconnaissance and test outbound HTTP access to 167.254.242[.]39:80 using curl and PowerShell. Next, it communicates with the remote server to download an executable named "cellbudget.exe" and executes it. The binary is a Rust-compil
