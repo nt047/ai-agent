@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ma5f-oxmu-uakh-ytyo
+A client certificate authorization bypass in Node.js TLS lets a client authenticated for one SNI hostname resume its…

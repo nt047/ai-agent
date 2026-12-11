@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/
+
+New TurnTag ICS malware changed settings in attacks on water utilities
+A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]
+Just a moment... Enable JavaScript and cookies to continue

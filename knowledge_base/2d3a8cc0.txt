@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-slw5-22j4-ux42-trwh
+Affected versions of `actix-http` apply the request header timeout only to the

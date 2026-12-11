@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-z3xk-zphk-ydew-moug
+ORAS (OCI Registry As Storage) is a CLI and library for managing artifacts in OCI registries. In ORAS CLI versions up…

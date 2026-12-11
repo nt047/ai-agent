@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-kjyb-t5kg-we3v-mixk
+An incomplete fix for CVE-2026-106072 in Node.js TLS hostname verification lets a certificate that only carries a DNS…

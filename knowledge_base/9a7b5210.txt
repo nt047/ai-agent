@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-j4pj-5zqh-tsfv-ww6t
+A security issue was discovered in Kubernetes where a malicious or compromised pod could bypass network restrictions…

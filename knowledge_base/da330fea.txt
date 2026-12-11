@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xpcm-ypn2-l4gt-5gfg
+A vulnerability in the in-band key negotiation exists in the AWS S3 Crypto SDK for GoLang versions prior to V2. An…

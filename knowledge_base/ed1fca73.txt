@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-pdue-e5tk-k6ej-2sst
+This CVE only affects Kubernetes clusters that utilize the in-tree gitRepo volume to clone git repositories from other…

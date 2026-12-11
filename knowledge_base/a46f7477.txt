@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html
+
+n which an attacker with a valid Drupal administrator login installed a malicious module with a web shell disguised as a PHP controller that turns a URL parameter into shell commands without requiring a login. After eight-and-a-half minutes of issuing the first command, the attacker deployed a custom Microsoft 365 phishing proxy on the victim's own domain. "The web shell and the phishing kit were two halves of one operation: the shell supplied access, secrets, a tunnel, and a map of the interna

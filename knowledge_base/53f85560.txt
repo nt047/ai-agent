@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
+
+ researchers traced that behavior to a cache orjson keeps for keys it has deserialized, which uses a weak hash and persists across operations. One request can overwrite cached keys so that a later, unrelated request is misread, including a request from another user, they said. The flaw is tracked as CVE-2026-111182, and its CVE record, published today, lists orjson 2.0.10 through 3.13.0 as affected. Three of the flaws are heap buffer overflows in the serializer: deeply nested arr

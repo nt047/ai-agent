@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
+
+ritical. The two identifiers became public last week and earlier this week, before the research itself did. Kim groups the work under the name Use-After-Rebirth and describes seven separate findings behind the two identifiers, each with its own exploit. "These two patches address most of the vulnerabilities in this bug class, though some remain," the researcher wrote. The remaining issues are not spelled out, and nothing in the research shows them getting past the two fixes.

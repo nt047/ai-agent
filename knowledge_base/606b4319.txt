@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-uddh-ow6g-mhlx-f7kf
+The `serde_cbor` crate is unmaintained. The author has archived the github repository.

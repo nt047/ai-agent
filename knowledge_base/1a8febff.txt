@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-e5pa-o2tr-sdgk-xrvj
+A padding oracle vulnerability exists in the AWS S3 Crypto SDK for GoLang versions prior to V2. The SDK allows users to…

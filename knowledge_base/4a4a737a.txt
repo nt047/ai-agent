@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
+
+Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
+Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
+
+"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an
+Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedback! F

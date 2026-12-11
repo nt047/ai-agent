@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-rzcr-g2wi-idse-rhtu
+A client certificate revocation bypass in Node.js TLS lets a client present a revoked certificate to a hostname whose…
