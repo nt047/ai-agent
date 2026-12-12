@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+
+HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
+
+HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for
+HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comme

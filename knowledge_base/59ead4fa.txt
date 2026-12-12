@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html
+
+settings, stop execution, or remove the implant and its traces from the machine. Storm-2453 mainly targets networks in Asia and the Middle East, and both it and a second Secret Blizzard sub-cluster actively target networks in Ukraine, where much of the group's current activity is concentrated, according to the company. The analysis does not say when the backdoor was first observed, how it reaches a machine, or how many organizations were affected. The company's techni

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
+
+ssic ASP.NET on the .NET Framework to execute code with the web application's permissions via a single web request. That includes Exchange Server, SharePoint Server and third-party applications built on ASP.NET, but not ASP.NET Core or .NET 5 and later. The company fixed it on Tuesday, and mass exploitation began within about a day. Its advice: install Tuesday's .NET Framework update and Thursday's separate update for a second IIS flaw, then reboot the server. Replace the machine keys o

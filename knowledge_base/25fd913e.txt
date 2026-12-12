@@ -1,0 +1,3 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html
+
+ed random number generator (RNG) usage in scientific datasets, tables, and vector graphics figures. Today Blacklight, a new research integrity company, has announced an initial tranche of 500 papers from Europe PMC believed to have unreported RNG usage, after conducting a large-scale screen with a custom code. Now I am following by releasing about 400 papers with my own observations of unreported RNG

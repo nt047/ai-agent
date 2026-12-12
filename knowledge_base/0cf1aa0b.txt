@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-45sl-cfwx-s2ks-6z36
+When a server is configured to support unencrypted HTTP/2, it reads a few bytes from each new connection to see if they…
