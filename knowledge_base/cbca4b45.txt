@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/
+
+Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2
+Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]
+Just a moment... Enable JavaScript and cookies to continue
