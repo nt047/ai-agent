@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+
+chain does not show which device signed a transaction, so their counts are based on withdrawal patterns and reports from some owners. The cause is a randomness API in the company's software development kit (SDK), the shared code its device apps call when they sign. In addition to the Bitcoin app, the affected apps include Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar. On Bitcoin, the risk is limited to Taproot accounts whose addresses start with bc1p and that sent funds with 
