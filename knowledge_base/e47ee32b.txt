@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
+
+18.1 containing a hidden malware downloader designed to infect Windows and macOS machines. The threat actor has been observed using the project maintainer's stolen credentials to push version 0.18.1 without their knowledge. As of writing, the malicious version has been quarantined on PyPI . The latest safe version listed on PyPI and the official MCP Registry is 0.18.0. "The project's release workflow also tried to publish 0.18.2 to PyPI, but PyPI rejected the upload at 21:2

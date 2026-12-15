@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-g6ff-a7w7-uhyc-5oxp
+Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in…

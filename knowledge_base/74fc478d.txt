@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
+
+Official Windows Mailbird installer compromised to push malware
+An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]
+Just a moment... Enable JavaScript and cookies to continue

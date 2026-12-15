@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-g34h-nnil-rhp2-hrup
+etcd is a distributed key-value store for the data of a distributed system. Prior to versions 3.5.33, 3.6.14, and…

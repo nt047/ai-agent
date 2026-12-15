@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
+
+s. Following responsible disclosure on November 9, 2026, Microsoft shipped an out-of-band fix for Microsoft Defender for Office 365 on December 6, 2026. The Windows maker said it has also taken action against the tenants used in this activity. There is no evidence of unauthorized access to customer tenants, mailboxes or data, it stressed. At the heart of the attack lies an impersonation technique that allows an attacker who controls a Microsoft 365 tenant to exploit a quirk in 

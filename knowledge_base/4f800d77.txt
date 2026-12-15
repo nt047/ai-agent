@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ftrl-it3r-bac6-nfcj
+Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview…

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
+
+er witnessing active probing or exploitation attempts, with the former exploited as a zero-day. Attacks exploiting CVE-2026-142748 have been found to deliver a wide range of payloads, including miners, trojans, and ransomware, suggesting widespread exploitation. More than 266,480 exploitation attempts have been recorded against the flaw over the past week, according to Previdian. Is Your Workforce Secured from AI Threats? Attackers now weaponize AI to launch personalized phishing atta

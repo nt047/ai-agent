@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ikab-ruup-oxlr-2a2r
+Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning…
