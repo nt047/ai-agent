@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
+
+GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
+GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
+
+The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.
+
+"This release addresses the security issue CVE-2026-151084, a vulnerability
+GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or l

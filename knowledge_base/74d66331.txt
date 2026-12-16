@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
+
+otentially extending to connected components and systems beyond the affected system." In the second week of December 2026, SAP security company Onapsis said it detected exploitation activity, roughly a month after the availability of the fix. It described the shortcoming as an authentication bypass in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform that an unauthenticated attacker can exploit to forge a SAML authentication response and lo

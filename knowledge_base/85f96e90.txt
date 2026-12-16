@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-kino-nkom-nt7l-kqps
+ws is an open source WebSocket client and server for Node.js. Prior to 5.2.8, 6.2.7, 7.5.14, and 8.23.0, a malicious…

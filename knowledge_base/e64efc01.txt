@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-injj-nl6g-uvgv-iknz
+Extractor.Extract checks archive entry paths lexically against the destination chroot and then creates files…

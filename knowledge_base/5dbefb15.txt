@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html
+
+day. The exact patched build numbers are not in the public advisory. They are in the vendor's customer patch document, listed by product and platform, so a version banner alone does not confirm the fix is installed. Release line Affected versions Fix 19c 19.3 to 19.32 19.33 or later 21c 21.3 to 21.24 December update (My Oracle Support CPU465) 23ai 23.4.0 to 23.26.3 23.26.4 or later Oracle's security advisory rates the flaw 9.8 out of 10, critical, and says an attacker needs no login 

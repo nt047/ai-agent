@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/
+
+Microsoft fixes Windows Hello issues caused by December updates
+Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]
+Just a moment... Enable JavaScript and cookies to continue

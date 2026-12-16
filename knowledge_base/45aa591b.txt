@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-og6p-6rlw-2mtt-u652
+Hono is a Web application framework that provides support for any JavaScript runtime. From 3.12.0 until 4.13.16, the…

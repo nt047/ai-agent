@@ -1,0 +1,6 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html
+
+Hacking the Law
+<p>In 2021 I first <a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>
+<p>Someone <a href="https://lexifina.com/blog/searching-the-tax-code-for-loopholes">just</a> <a href="https://lexifina.com/blog/formalizing-the-us-tax-code">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href="https://lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods">tax law</a> of 202 countries.</p>
+<p>This is all early days for this sort of thing, but really interesting. Don&#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&#8212;attorneys and accountants&#8212;before use. I&#8217;m sure this kind of thing is happening in the basements of large investment banks right no

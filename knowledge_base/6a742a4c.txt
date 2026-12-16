@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html
+
+24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login
+A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.
+
+Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Oracle24Shell".
+
+It lives in XML DB, a built-in part of the database that handles web requests and
+24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or 
