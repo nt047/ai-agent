@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html
+
+. If the server response is "denied," no payload is released, and the stager exits. The attack leverages a known technique called environmental keying, which uses cryptography to constrain execution to a specific target environment based on values present only on that machine, such as computer name, network shares, and volume serial number. "By generating the decryption keys from target-specific environmental values, environmental keying can make sandbox detection, anti-virus de

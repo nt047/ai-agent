@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+
+Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens
+Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.
+
+The access issue has been mitigated, and the maintainers do not believe users need to take any action.
+
+The project's own checks have turned up no tampered artifacts
+Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a com

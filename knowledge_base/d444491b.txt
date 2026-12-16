@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+
+entication. A firewall patched in September can therefore still need the newer updates. A device is vulnerable if it runs an affected release and has SSL VPN enabled, or IKEv2 remote-access VPN with client services enabled. The CVE record lists 133 affected ASA releases and 60 FTD releases, the oldest being ASA 9.16.1 and FTD 7.0.0. Secure FMC Software, the management product, is not affected by any of the five flaws disclosed yesterday. In November, the company's Produc

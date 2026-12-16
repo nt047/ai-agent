@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/
+
+RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives
+A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]
+Just a moment... Enable JavaScript and cookies to continue

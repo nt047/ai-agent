@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
+
+ding Ubuntu, Debian, Red Hat Enterprise Linux, and Fedora. Reaching root this way needs an attacker who can already run code on the machine, so it is not a remote, internet-based attack. The bug matters most where people who are not fully trusted can run code: shared servers, build runners, and the hosts behind containers and Kubernetes nodes. No attacks using it have been reported in public sources as of publication. In his oss-sec disclosure , Niccolini put the container risk at "host

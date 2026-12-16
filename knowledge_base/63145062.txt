@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+
+en-source language whose project says has been downloaded more than 100 million times. The trouble surfaced on the day of the disclosure, when the security team at turbopuffer , a vector-search company, reported that an IAM user from the project's AWS account had tried to access the search company's systems, the security advisory says. That user was used only for testing CI scripts, and the repository in question contained an accidentally checked-in copy of the key that seals it
