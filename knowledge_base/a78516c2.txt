@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-mrpw-hpoi-k6hf-eso2
+oras-go is a Go library for managing OCI artifacts. Prior to 2.6.1, auth.Client follows the realm URL from a registry's…

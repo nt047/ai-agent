@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+
+3.1 Citrix NetScaler ADC 14.1-FIPS 14.1-73.64 FIPS and later releases of 14.1-FIPS Citrix NetScaler ADC 13.1-FIPS and 13.1-NDcPP 13.1-37.296 and later releases of 13.1-FIPS and 13.1-NDcPP Citrix NetScaler SVM 14.1-73.64 and later releases of 14.1 Citrix NetScaler SVM 13.1-64.43 and later releases of 13.1 In an X post shared today, Defused Cyber said it detected an artificial intelligence (AI) or agentic threat actor exploiting CVE-2026-141110 from rotating IP addresses. "A single AI 

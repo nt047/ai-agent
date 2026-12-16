@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
+
+main without a pull request or review, shows that the attack ran in three stages over nearly two and a half hours. Specifically, the modifications abuse the project's workflows to dump production credentials and Kubernetes Secrets into public GitHub Actions logs. "The first sent the runner environment and the production kubeconfig to a remote server. The second made no network connection at all: it printed encoded secrets into the repository's public build logs, and patched t

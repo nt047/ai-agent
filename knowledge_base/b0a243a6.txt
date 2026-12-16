@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-sifk-57qs-2ist-6p4k
+The [upstream repository] was archived on October 1, 2026, after the

@@ -1,0 +1,6 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html
+
+AI Recovers Typing from Audio
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>
+<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>
+AI Recovers Typing from Audio - Schneier on Security Schneier on Security Menu Blog Newsletter Books Essays News Talks Academic About Me Search Powered by DuckDuckGo Blog Essays Whole site Subscribe Home Blog AI Recovers Typing from Audio Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone. Tags: AI , computer security , LLM , passwords Posted on December 15, 2026 at 7:03 AM • 7 Comment

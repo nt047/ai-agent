@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html
+
+-time secret number, called a nonce , that must stay unpredictable. If part of the nonce follows a fixed pattern, enough signatures from a single key can reveal that key. Taproot's signing standard, BIP340 , describes a way of making nonces that should prevent such a pattern, the researchers say. The cause appears to be software that did not follow the standard correctly. The six researchers work at Fraunhofer SIT, Ruhr University Bochum and other German institutions. For their res

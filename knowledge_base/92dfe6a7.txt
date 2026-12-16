@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html
+
+d at 18.76% . ANY.RUN’s top eight phishing kits in 2026, compared with their 2025 detection shares EvilTokens, Kali365, and Forg365 were new entries in ANY.RUN’s 2026 phishing rankings. EvilTokens and Forg365 took the top two spots in the report’s Q4 observations, making them priorities for closer monitoring in 2027. EvilTokens shows what a static URL check can miss. The phishing page’s encrypted content appeared only after the browser rendered it. T

@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/
+
+AI-powered attack hijacked DEUTZ SerDia updates to push infostealer
+Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]
+Just a moment... Enable JavaScript and cookies to continue

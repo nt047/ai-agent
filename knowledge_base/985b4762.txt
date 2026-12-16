@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+
+rt. iCloud Private Relay is designed to limit IP address-based tracking on Apple devices. Bundled as part of the iCloud+ subscription, the feature makes use of two separate relays so that no single party, including Apple, can link a user's IP address to a website they visit. In August, the researchers flagged three different ways through which a user's real IP address is leaked even when iCloud Private Relay was enabled: DNS prefetching, WebAuthn Related Origin Requests, an
