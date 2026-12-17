@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
+
+ its honeypots were detected on December 15, 2026, with unknown attackers leveraging the flaw to create backdoor administrator accounts on the FortiWeb. "A day later, an intruder logged in with a backdoor account planted through the vulnerability, and less than two hours later it had stolen the device's configuration, recovered the passwords stored in it, and signed in to an internal application behind the WAF [web application firewall]," security researchers Michael Katchinskiy a

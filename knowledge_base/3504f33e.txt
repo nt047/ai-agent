@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
+
+ecurity firm, after the hackers left their own logs on a server running ARTEX , a tool that uses multiple AI models to carry out cyberattacks. The firm declined to name the victim, but a source with knowledge of the attacks told Forbes that the target was the department's alert system, run by its Office of the Chief Information Officer, and that the logs indicated stolen data on federal law enforcement personnel. The attackers copied files, including from the system's databases, on De

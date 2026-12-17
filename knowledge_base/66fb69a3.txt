@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-21049
+Malicious code in selfsigned-generator (npm)

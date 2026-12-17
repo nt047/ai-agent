@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-21751
+Malicious code in ai-persona-sdk (npm)
