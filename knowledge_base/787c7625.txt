@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
+
+Redis suffers security breach exposing customer database backups
+Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html
+
+ppears for the holidays. Here are the stories. Account takeover in 18 seconds Hostile Harbor Phishing Kit Conducts Scripted Account Takeover A "quickly evolving" adversary-in-the-middle (AitM) phishing kit has been attributed to more than 2,890 successful logins across 286 identities in 265 of partner organizations, according to Huntress. The kit has been codenamed Hostile Harbor by the managed security platform. "Hostile Harbor doesn't just steal a session token; it launches a scripted account 

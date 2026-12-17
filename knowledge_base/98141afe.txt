@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/
+
+Germany sends Android device alerts to Keenadu malware victims
+Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]
+Just a moment... Enable JavaScript and cookies to continue
