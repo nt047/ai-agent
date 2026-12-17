@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html
+
+ag pointing to a 12 KB JavaScript file ("jQuery.1.3.1.js") hosted on GitHub that's delivered via jsDelivr. The GitHub payload, for its part, is a remote-control loader that retrieves and runs a skimmer designed to steal card numbers, expiry dates, Card Verification Value (CVV) numbers, and contact details (if the form has them). The malware presents itself as a "chat SDK" to evade detection. In both cases, the loader uses a WebRTC data channel on UDP port 40000 and execute

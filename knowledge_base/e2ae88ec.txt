@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/
+
+Hackers now exploit max-severity SAP NetWeaver flaw in attacks
+Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]
+Just a moment... Enable JavaScript and cookies to continue

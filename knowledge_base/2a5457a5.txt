@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html
+
+stigation into spyware delivered through targeted ads, according to the report it published today. Logs exposed on the server showed the exploit had been fired at phone numbers in Israel, Finland, China, and Yemen. Neither the logs nor the technical report establishes that any of those phones was actually infected. The logs also leave open who controlled the numbers and whether any data was taken. The researchers did not test whether the console could aim at numbers of its choosing. The s

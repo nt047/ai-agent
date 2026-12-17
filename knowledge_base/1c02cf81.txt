@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-fplo-e2et-d2e2-2ibt
+### Impact

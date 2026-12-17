@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html
+
+lassical algorithm, needing no quantum computer, for the elliptic curve discrete logarithm problem, the hard math that stops anyone from computing a private key from a public one. The claimed running time is subexponential, meaning its cost grows far more slowly than the cost of the best attacks known today as key sizes grow. The research preprint credits OpenAI Codex with much of the algorithm's design, the math, the formal proofs, and the writing. Its provenance statement says that,

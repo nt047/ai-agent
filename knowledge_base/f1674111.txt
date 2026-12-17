@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-bxun-rdqd-wyab-37ao
+If one side of the TLS connection sends multiple key update messages post-handshake in a single record, the connection…

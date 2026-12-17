@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/
+
+Microsoft: Users may need to reinstall Windows to fix update failures
+Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]
+Just a moment... Enable JavaScript and cookies to continue

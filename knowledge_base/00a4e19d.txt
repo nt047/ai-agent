@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-eof4-tiws-iput-tc7a
+The Dial and LookupPort functions panic on Windows when provided with an input containing a NUL (0).
