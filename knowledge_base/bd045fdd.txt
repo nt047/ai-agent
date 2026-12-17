@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
+
+US Justice Department confirms cyberattack amid AI hacking wave
+The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
+Just a moment... Enable JavaScript and cookies to continue

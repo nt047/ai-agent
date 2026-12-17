@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
+
+Luxury watchmaker OMEGA discloses data breach impacting customers
+Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]
+Just a moment... Enable JavaScript and cookies to continue
