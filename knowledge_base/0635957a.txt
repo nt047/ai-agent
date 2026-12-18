@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/
+
+FreshBooks takes accounting platform offline after security threat
+Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]
+Just a moment... Enable JavaScript and cookies to continue
