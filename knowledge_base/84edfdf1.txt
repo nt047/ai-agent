@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-22010
+Malicious code in ErisRubyBackend (RubyGems)

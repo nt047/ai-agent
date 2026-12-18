@@ -1,0 +1,7 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html
+
+New Cryptanalytic Results Against ECC
+<p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
+<p>Thomas Ptacek&#8217;s <a href="https://news.ycombinator.com/item?id=50926820">comments</a>:</p>
+<blockquote><p>If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated...</p></blockquote>
+429 Too Many Requests 429 Too Many Requ

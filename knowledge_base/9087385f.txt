@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-22011
+Malicious code in rgsectest22285path (RubyGems)

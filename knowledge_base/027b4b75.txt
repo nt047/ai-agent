@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
+
+Booking.com warns of third-party breach exposing ID verification data
+Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
+
+Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution
+A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
+
+One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.
+
+The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart
+Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a com

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
+
+lease before 26.15.1 is affected, according to the security advisory . That includes 26.15.0, which arrived in last week's earlier security release carrying fixes for 17 other flaws. The lines and their first fixed releases: Node.js 26 (LTS): every release before 26.15.1 is affected. Upgrade to 26.15.1 or later. Node.js 27 (alpha): builds up to and including 27.0.0-alpha.0.3.0 are affected. Upgrade to 27.0.0-alpha.0.4.0. Node.js 22 and 24 (LTS): not affected by this flaw. A fai
