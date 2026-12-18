@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+
+hen the attacks began, how many organizations are affected, and whether these efforts were successful. ServiceNow has deployed an update to hosted instances, and provided the update to its partners and self-hosted customers. ServiceNow AI Platform Zurich - Patch 12a W48, Patch 12 W46 and later, Patch 12m W46 and later, Patch 12a W46 and later, and Patch 13 W46 and later ServiceNow AI Platform Australia - Patch 5b W48, Patch 5a W46 and later, Patch 5b W46 and later, Patch 5c, Patch 6

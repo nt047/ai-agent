@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+
+SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
+SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
+
+The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
+
+"The management console REST API of SonicWall SMA 1000 Series appliances
+SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question
