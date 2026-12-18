@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+
+nd Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials, and create and schedule conferences. CVE-2026-146868 (CVSS score: 9.9) - An arbitrary file upload vulnerability in the MiCollab Client Service component that could allow an authenticated attacker to upload a specially crafted file due to insufficient validation of uploaded content 

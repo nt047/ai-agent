@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-zzst-r2qm-oe4l-bqme
+Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while…

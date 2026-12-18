@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-l63h-g5va-xvt4-o7ax
+FFmpeg before 8.1.3 contains an information disclosure vulnerability in the LCL/ZLIB video decoder that allows…

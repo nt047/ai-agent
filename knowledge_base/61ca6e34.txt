@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+
+ as being distributed using ClickFix attacks and launched via DLL sideloading ("mozglue.dll") using legitimate signed Mozilla Firefox binaries ("plugin-container.exe"). The malware is designed to facilitate browser profile manipulation and command-and-control (C2) agent communication, as well as install a watchdog component that spawns and manages child processes, while configuring them to spoof their parent process. Notably, it creates mutexes called "suomi_com_guard_" and "suomi_

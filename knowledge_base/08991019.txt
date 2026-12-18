@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-nlat-w2pc-22ps-ah64
+A norm.Iter can enter an infinite loop when handling input containing invalid UTF-8 bytes.

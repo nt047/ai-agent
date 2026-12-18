@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xiz6-l4a3-pur5-u2ct
+PyJWT is a Python implementation of JSON Web Token standards. Prior to 2.14.0, PyJWT get_signing_key_from_jwt is…

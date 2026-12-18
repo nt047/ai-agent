@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-wv5q-776f-5icd-v26c
+PyJWT is a Python implementation of JSON Web Token standards. Prior to 2.14.0, PyJWT PyJWKClient is affected because…

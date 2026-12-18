@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-z2mm-4qrh-w5zp-jmkc
+PyJWT is a Python implementation of JSON Web Token standards. Prior to 2.14.0, is_pem_format in jwt/utils.py is…
