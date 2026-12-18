@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
+
+ 9.3 under CVSS 3.1 and 9.2 under CVSS 4.0, and it affects far more releases than either. Apache rates 5 of the 39 Important, 33 Moderate and 1 Low. Eight reach a critical-range score of 9.0 or higher under at least one of the two CVSS versions. CVE-2026-150577 causes the proxy to treat a request with two Transfer-Encoding: chunked header lines as having no body, the project's security advisory says. The proxy then reads that body as more requests on the same connection. That di

@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+
+Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.
+
+LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those
+Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/fee

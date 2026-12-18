@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-7gy7-spdf-m575-ce6b
+SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability that allows attackers able to…

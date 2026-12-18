@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-2d6d-hbks-vfi5-2d4z
+Out-of-bounds read vulnerability in Apache Arrow Rust (`arrow` crate), from version 33.0.0 through to versions 57.3.1…

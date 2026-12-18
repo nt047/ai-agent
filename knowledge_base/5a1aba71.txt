@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-3dmu-iwvt-sjfi-yfd7
+url.Parse insufficiently validated the host/authority component and accepted some invalid URLs.

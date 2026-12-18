@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html
+
+guardrail the way a real attacker would, fix the gaps where things slip through, and run a validate again after each change. The Limits of Current AI Security Testing Most teams have tested their AI in some way, but each of the common methods leaves a gap. Functional QA uses the inputs the application was designed for, not inputs designed to make it misbehave. A model safety evaluation tests the model alone, without your guardrail, system p

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-tdc5-cazv-aeot-7r2f
+iCalendar is a Ruby library for dealing with iCalendar files in the iCalendar format defined by RFC-5545. Starting in…

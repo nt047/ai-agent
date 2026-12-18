@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+
+the rest of the fixes. The 9.9-rated flaw is the most direct route. A caller with any virtual key, even one limited to a single model, could point a provider request at an address of their choosing and receive the provider API key configured for the model, according to the credential-exposure advisory . The same caller could direct that request to internal hosts that only the proxy can reach and could read the proxy's environment variables, including the master key, the data

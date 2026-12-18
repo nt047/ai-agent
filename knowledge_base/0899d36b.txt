@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/
+
+SonicWall warns of critical SMA1000 flaw targeted in attacks
+SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]
+Just a moment... Enable JavaScript and cookies to continue

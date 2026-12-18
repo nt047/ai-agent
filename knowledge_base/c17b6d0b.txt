@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-2fwh-4tty-ohoq-d57l
+Calling Decoder.Decode on a message which contains deeply nested structures can cause a panic due to stack exhaustion…

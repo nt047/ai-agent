@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-3der-owky-nnnn-2iyk
+Pathological inputs could cause DoS through consumePhrase when parsing an email address according to RFC 5322.

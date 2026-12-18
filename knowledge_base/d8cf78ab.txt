@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-35cj-g7xy-dfuh-hmgt
+The ParseAddress function constructs domain-literal address components through repeated string concatenation. When…

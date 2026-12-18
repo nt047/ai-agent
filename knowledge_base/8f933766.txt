@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-36rs-wcdn-i24k-uppm
+A certificate with a URI which has a IPv6 address with a zone ID may incorrectly satisfy a URI name constraint that…
