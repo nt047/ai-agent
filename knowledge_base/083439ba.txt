@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
+
+, a bug type called a use-after-free. The bug has been present since kernel version 4.4, which means unpatched systems going back years carry it wherever they accept inbound IPv4 TCP connections. The kernel team rates it 9.8 out of 10 on the CVSS scale. Multipath TCP , or MPTCP , is an optional feature that lets a single connection use multiple network paths at once, and until this week, it was the main publicly discussed route to the flaw. In Anthropic's October demonstrat

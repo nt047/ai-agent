@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
+
+Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
+
+The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.
+
+A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the
+Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feed
