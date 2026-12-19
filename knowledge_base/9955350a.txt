@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-pe4f-3jhf-meat-lukd
+PyJWT is a Python implementation of JSON Web Token standards. From 2.13.0 until 2.14.0, HMACAlgorithm.from_jwk is…

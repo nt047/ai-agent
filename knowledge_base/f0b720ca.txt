@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-33lq-7b5i-zvev-uvja
+In a BIND resolver, inbound DNS protocol messages with a particular structure will result in additional processing…

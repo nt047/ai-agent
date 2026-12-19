@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-5lns-gzlv-hp2l-5hql
+HTTP/2 servers could end up crashing due to inadvertently modifying its HPACK encoder concurrently. This happens…
