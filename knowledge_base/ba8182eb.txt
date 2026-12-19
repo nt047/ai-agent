@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: GHSA-vmmj-pfw7-fjwp
+npm PraisonAI codeMode sandbox escape via Function constructor

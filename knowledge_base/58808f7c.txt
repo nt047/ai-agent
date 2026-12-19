@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-b7ui-lmvo-5vle-6efq
+Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive…

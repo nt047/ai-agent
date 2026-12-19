@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: GHSA-vjv9-7m7j-h833
+npm PraisonAI SandboxExecutor allowedCommands bypass via shell chaining

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-vxcj-v3qu-xfdz-37xv
+GitHub CLI (gh) is GitHub’s official command line tool. Prior to 2.93.0, GitHub CLI incorrectly includes…

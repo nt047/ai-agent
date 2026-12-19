@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-f4bv-nnkm-nqxu-frut
+When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in…

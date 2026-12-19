@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-k4wr-hdmt-d2u4-f6pq
+GitHub CLI (gh) is GitHub's official command line tool. Prior to version 2.97.0, gh auth status masked only the…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-o5pn-l6cf-s6xb-bcnz
+Allocation of resources without limits or throttling in .NET allows an unauthorized attacker to deny service over a…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-wp52-ve6y-m4zj-f4c6
+GitHub CLI (gh) is GitHub’s official command line tool. Prior to 2.97.0, gh attestation verify  builds the…

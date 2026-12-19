@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: GHSA-9752-mhqh-h34f
+npm PraisonAI AgentOS exposes unauthenticated agent listing and invocation
