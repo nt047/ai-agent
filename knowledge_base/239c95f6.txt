@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-kn4f-gh4r-i4p7-kogz
+filelock is a platform-independent file lock for Python. From 3.13.2 until 4.2.12, on Unix, FileLock locks a regular…

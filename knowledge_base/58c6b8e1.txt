@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-cbe6-mwzr-ru7e-b2ix
+When coalescing adjacent text nodes in addText and fosterParent, appending to an existing TextNode's Data via string…

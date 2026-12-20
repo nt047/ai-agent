@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-tctq-d6v2-uie6-gwoo
+A malicious HTTP/2 peer can cause excessive CPU consumption in the client or server by opening a large number of…

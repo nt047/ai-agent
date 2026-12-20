@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-fkme-nj32-atjg-xvyy
+Handshake messages, such as KeyUpdate, are always considered as state-advancing, regardless of whether a handshake has…
