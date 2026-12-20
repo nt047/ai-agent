@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-rbv4-xwqd-w5vq-7wcu
+On Unix systems, opening a file in an os.Root improperly follows symlinks to locations outside of the Root when the…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-jrl7-m24g-dp4r-r7yf
+NewNTUnicodeString does not check for string length overflow. When provided with a string that overflows the maximum…
