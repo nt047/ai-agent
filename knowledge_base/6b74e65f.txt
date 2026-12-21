@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-d6p7-jlne-4oyn-wjac
+The chrono-tz crate is unmaintained; all versions are affected.

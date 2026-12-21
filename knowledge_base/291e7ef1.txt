@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-tywa-vypz-tr3m-5w4r
+An HTML injection vulnerability in Vaultwarden prior to v1.32.5 allows attackers to execute arbitrary code via…

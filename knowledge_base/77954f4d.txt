@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-hama-bzo7-ojpk-zaz4
+A flaw was found in Wasmtime's Cranelift code generator component. An attacker could exploit an overflow vulnerability…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-kyge-zsde-vvd2-37ay
+A flaw was found in Wasmtime's Cranelift code generator. A remote attacker can exploit this vulnerability by providing…
