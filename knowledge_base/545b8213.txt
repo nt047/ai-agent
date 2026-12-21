@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html
+
+ntion this week. ⚡ Threat of the Week Microsoft 365 Flaw Lets Attackers Spoof Over 100 Brands and Bypass Email Authentication — Microsoft addressed a flaw that allowed attackers to impersonate over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign has been codenamed SoftSeal by Guardio. The attacker att

@@ -1,0 +1,8 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
+
+Meta Spies on Muse Conversations
+<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href="https://muse.ai/blog/muse-interests-connector">interests</a>&#8220;:</p>
+<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.</p></blockquote>
+<p>Basically, they will use your Muse conversations to target ads.</p>
+<p>Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users...</p>
+Meta Spies on Muse Conversations - Schneier on Security Schneier on Securit

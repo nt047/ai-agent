@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html
+
+Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
+Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.
+
+The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from
+Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a

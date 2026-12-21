@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html
+
+ild or install command, so the projects' own automation ran the attacker's script with nothing merged. The code ran in 9 of the 11, the researchers found: in GitHub Actions jobs that held secrets at Gemini CLI and Genesis, and in Vercel and Netlify preview builds at Supabase, Excalidraw, tRPC, Material UI, Chakra UI, nodejs.org, and Strapi's documentation repository. At Gemini CLI, a workflow chain did the damage, the technical analysis shows. A first workflow ran on the pull requ
