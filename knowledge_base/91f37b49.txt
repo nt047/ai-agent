@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+
+heir own servers were attacked. The flaw lets anyone who can send requests to a checker running as a web service run commands on the server, with no login or user interaction needed, the maintainers said in their security advisory . They rate it critical, with a CVSS score of 9.8. The flaw is tracked as GHSA-h42g-x9f9-rgvr and has no CVE identifier. The fix is in version 26.12.22. Running commands needs a Saxon build that allows its Java extension calls: the Saxon 9.1 bundl
