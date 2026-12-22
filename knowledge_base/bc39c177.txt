@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html
+
+o a name starting with ../ wrote the file outside the attachment folder. From there, the attacker plants files elsewhere in the app's private storage, including forged copies of two internal settings files that Google Messages reads to pick the on-device components that screen messages for spam. The next time Android restarts the app, it loads the forged settings, so the spam check points at the attacker's planted files instead of the real ones. One ordinary text message from a n

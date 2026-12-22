@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/
+
+Yazio data breach exposes personal data of 26.5 million users
+Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]
+Just a moment... Enable JavaScript and cookies to continue

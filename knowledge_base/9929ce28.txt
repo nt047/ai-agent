@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html
+
+Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks
+A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.
+
+The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The
+Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a co

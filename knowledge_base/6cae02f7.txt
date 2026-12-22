@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html
+
+Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages
+A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.
+
+The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break
+Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a c

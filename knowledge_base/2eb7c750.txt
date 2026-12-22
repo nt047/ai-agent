@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html
+
+the company does not want to give customers "a date we cannot stand behind." The credentials belong to integrations, the connections that tie the hosted service desk into a customer's own systems, such as email and directories. An integration signs in as an application with its own secret, so whoever holds a valid secret can authenticate without any user's password or multi-factor prompt. Nomios said in its SOC advisory that its monitoring detected misuse starting at about 01:38 UTC on 

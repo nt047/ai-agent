@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: GHSA-qcj4-cj8p-fhf4
+decompress: path-prefix containment bypass allows arbitrary file write outside the extraction directory
