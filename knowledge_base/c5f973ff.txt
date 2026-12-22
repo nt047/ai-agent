@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ifsj-ue55-txog-2lv5
+ApostropheCMS is an open-source Node.js content management system, and sanitize-html provides a simple HTML sanitizer…

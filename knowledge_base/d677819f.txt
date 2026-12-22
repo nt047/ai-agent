@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-lkmq-sedy-qxpr-b3hl
+snappy-java is a Java port of the snappy, a fast C++ compresser/decompresser developed by Google. Prior to 1.1.10.9…

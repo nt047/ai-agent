@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+
+ug. It crashes while collecting files and never reaches the code that sends them. The published version should not leak any data." The attack has been traced back to a single GitHub commit made by sre-ci-robot, the project's GitHub automation account, with the attacker abusing the repository's existing release workflow to publish the malicious package through PyPI's Trusted Publishing mechanism. The commit, made to "pymilvus/__init__.py," added over 160 lines under the guise of 

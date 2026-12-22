@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
+
+ back to 2013, so all OpenWrt releases that ship uhttpd-mod-ubus are affected," the project said, referring to the module that LuCI relies on. The fix shipped in OpenWrt 25.12.7 and later and in snapshot builds made since November 6, according to the project's security advisory . Users who build their own images or update packages separately need uhttpd package version 2026.11.05~93b05e0b or newer. The researcher who reported the flaw, credited as GitHub user jro-calif, demonstrated

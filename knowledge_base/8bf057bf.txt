@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-kamg-dzmj-j7ub-4zjp
+vega-functions provides function implementations for the Vega expression language. Prior to version 6.1.1, for sites…

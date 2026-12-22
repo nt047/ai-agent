@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-meks-e6w3-c43r-z7yx
+OpenTelemetry Python provides the Python API and SDK for OpenTelemetry. Prior to 1.45.1, the opentelemetry-api function…

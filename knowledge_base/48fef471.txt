@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-kkti-776t-teda-nes3
+Glob matches files using patterns the shell uses. Prior to 14.0.6, the glob ignore option composes absolute ignore…

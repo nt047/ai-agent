@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+
+Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials
+Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;
+
+According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.
+
+The
+Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a com

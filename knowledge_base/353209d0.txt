@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
+
+bility Exploitation Benchmarks, exploit success rate (%) on ExploitGym and capability coverage (%) on ExploitBench. Source / Image courtesy of: MopMonk AI (Tophant Technology) & ExploitGym Leaderboard On the public ExploitGym leaderboard , MopMonk-DS-1.0-Preview (211 solved targets) also ranks ahead of specialized and open-weight models VDM-Dawn (18.4%, 160 targets) and GLM-5.3 (15.0%, 130 targets), as well as Anthropic's earlier frontier release Claude Opus 5 (22.

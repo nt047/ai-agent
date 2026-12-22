@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
+
+OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access
+OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.
+
+The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.
+
+The default firewall blocks access to the web server from the internet, so with standard
+OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or le

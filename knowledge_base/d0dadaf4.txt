@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
+
+Ivanti shuts down ITSM cloud services after AI-driven cyberattack
+Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
+Just a moment... Enable JavaScript and cookies to continue

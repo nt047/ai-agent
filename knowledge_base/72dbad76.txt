@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ik22-7sxt-67km-o2d5
+Socket.IO enables bidirectional and low-latency communication for every platform. From 4.1.0 before 6.6.7, Engine.IO…

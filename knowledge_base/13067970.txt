@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-iz74-q4jd-ritz-535y
+Xerial snappy-java before 1.1.10.9 contains an unbounded memory allocation vulnerability that allows attackers to…
