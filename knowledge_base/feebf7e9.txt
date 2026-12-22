@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
+
+ti has stopped VPN, BIDS, and Anonymous User service as a proactive measure. "We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these customers," Ivanti said . The company has also corroborated Microsoft's assessment that the attack is automated using artificial intelligence (AI)-driven tooling, including ARTEX , adding there is no evidence of a zero-day vulnerability. "What makes ARTEX significant is how quickly i

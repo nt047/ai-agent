@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html
+
+. On-premises customers: Change the service account password associated with the Click application. The development comes as Huntress said it observed a threat actor engaging in a "pattern of unauthorized abuse of ClickDimensions customer application secrets" across multiple organizations. The managed security provider said it detected this unauthorized abuse across 18 Microsoft 365 or Google Workspace tenants monitored by it. "Apps use these secrets to prove their identity to M
