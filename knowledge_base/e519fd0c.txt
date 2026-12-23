@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html
+
+Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords
+A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.
+
+MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.
+
+Ops Manager is
+Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a c

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html
+
+ough which the attacker conducts hands-on operations to copy the victim's WhatsApp Web session using previously undocumented tools like WA Extractor and WA Sync. This, in turn, allows the operator to take control of the victim without having to obtain a password, one-time code, or QR code scan. WA Extractor, first implemented in Go and then rewritten in C last month, functions as a WhatsApp Web session stealer generated from a Chinese-language web panel. It collects the WhatsAp

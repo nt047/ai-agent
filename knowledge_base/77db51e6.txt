@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/
+
+DigiCert, Barnes & Noble sites compromised to steal credit cards
+Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]
+Just a moment... Enable JavaScript and cookies to continue

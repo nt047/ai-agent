@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html
+
+inistrator who installed either one is running an affected release. As of today, no fixed version is named in the company's security alert , the CVE record , or the download page . The public record does not rule out a customer-only hotfix, so administrators should confirm with the vendor that a build is repaired rather than guessing based on version numbers. The company traces the flaw to a mismatch in how uppercase and lowercase Unicode characters are handled in the password r

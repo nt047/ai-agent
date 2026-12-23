@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html
+
+Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
+Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.
+
+In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all
+Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/fee

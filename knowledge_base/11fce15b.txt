@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html
+
+of its efforts to find and disclose vulnerabilities in open-source software following the release of the Claude Mythos Preview model. Of these, maintainers have patched at least 496, accounting for about 37% of the reported vulnerabilities. As of writing, more than 1,800 open-source projects have either already enrolled or submitted a request to be added. Anthropic has also touted the increased thoroughness of OSS Scanner, claiming that it finds almost twice as many vulne
