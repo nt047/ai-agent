@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html
+
+ssigned, not when the bugs were found. The notices for the four flaws in this story report no attacks. Nor was it a record day. Big batches follow from the assignment policy , which hands out identifiers as part of the stable release process. December 3 brought 624 messages on the same list, and an earlier CVE surge counted by The Hacker News reached 2,306 announcements in the two weeks to December 7. Yesterday's total, checked against the list's daily archive , comes to 548 distinct CVE IDs

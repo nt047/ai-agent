@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/
+
+Game marketplace itch.io discloses data breach affecting early users
+Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]
+Just a moment... Enable JavaScript and cookies to continue

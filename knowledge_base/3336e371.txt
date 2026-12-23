@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html
+
+ company detected and blocked automated password-guessing attempts against Redis Cloud sign-in, according to the incident update . Its investigation so far has found no evidence that a customer account was accessed through those attempts, and it did not link them to the intruder who breached its development systems. The December breach began on December 13, when an attacker accessed a service the company uses to manage software test results and read stored credentials 

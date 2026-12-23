@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html
+
+Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware
+Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.
+
+The five affected sites are Vimm's Lair, MyRealGames, Ziperto,
+Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a questi

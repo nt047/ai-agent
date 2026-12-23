@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html
+
+Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach
+Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.
+
+It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.
+
+Which systems the credentials unlocked, when the access began, and who was behind it remain
+Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedb

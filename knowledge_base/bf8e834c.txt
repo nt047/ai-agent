@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html
+
+EC validation, so anything trusting it could have accepted an address the parent domain's operator never published. DNSSEC has a resolver check answers against signatures that each zone's owner publishes. To save queries, a resolver can also reuse a validated, cached proof that a range of names does not exist, answering later queries itself. This feature, called aggressive synthesis , is on by default in all four products, the team says, and BIND's maintainer confirms it for th

@@ -1,0 +1,8 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html
+
+Anthropic’s Offer to Fund Biology Research
+<p><em>This essay was written with Barath Raghavan, and originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai">The Guardian</a>.</em></p>
+<p>AI is coming for biology.</p>
+<p>Last week, Anthropic <a href="https://www.anthropic.com/conjectures">announced</a> new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them.</p>
+<p>These are hypotheses: things that Claude is suggesting <em>might</em> be true. Unlike mathematics, where AIs can determine truth without consulting the real world, biology requires experimentation&#8212;and that requires human scientists. To bridge this gap, ...</p>
+Anthropic's Offer to Fund Biology Research - Schneier on Se

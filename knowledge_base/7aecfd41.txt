@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html
+
+on run by SoftDeluxe." The campaign came to light after the attack surface management platform discovered more than 3,060 files left publicly accessible on the attacker's own infrastructure ("48.102.161[.]144"), including AI agent activity logs, task records, attack scripts, and malware artifacts. Analysis indicates that the end goal is to make the sites' download links serve the operator's installer, with the campaign recording 18,792 changed posts on Ziperto, 13,442 updated software li

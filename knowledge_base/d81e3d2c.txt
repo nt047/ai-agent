@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
+
+InfraTrust warns of exploited network device flaws, AI-powered attacks
+Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/grafana-patches-critical-sql.html
+
+is turned on. Fixed builds are available for six release lines, and the company credited OpenAI with reporting the flaw. Viewers can query data sources directly, even when they cannot edit a dashboard, and, by default, a user can query any data source in the organization, according to Grafana's roles documentation . Enterprise data source permissions can restrict which accounts may query a data source, so effective access varies by setup. A separate setting allows a Grafana 
