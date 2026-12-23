@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RUSTSEC-2026-0716
+Incorrect handling of namespaces on `set` tag leads to XSS

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RUSTSEC-2026-0715
+Stack overflow when deserializing deeply nested bencode
