@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+
+working in conjunction with external security experts using AI assisted exploration." According to PaperCut, Anthropic's security researchers detected suspicious activity and used its Claude AI model to identify potential exploits and reproduce them in a lab environment. PaperCut said the attack chain involves multiple vulnerabilities, but has yet to disclose their CVE identifiers or technical details. The company has not identified the attackers or disclosed how many servers have been compro

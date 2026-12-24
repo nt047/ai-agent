@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-20719
+Malicious code in speechenvoy (PyPI)

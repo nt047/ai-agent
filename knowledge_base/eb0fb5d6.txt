@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-pvib-kljd-gwkp-fujw
+In Reactor Core, applications that use the Flux.windowTimeout operator with fairBackpressure enabled are vulnerable to…

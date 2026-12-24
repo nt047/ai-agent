@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-rs6a-jzuc-mqbg-it7r
+Spring Framework applications that use Spring's data binding infrastructure to apply user-supplied property paths onto…
