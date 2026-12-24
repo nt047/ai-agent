@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+
+these vulnerabilities are expected to be released in PaperCut NG/MF 26.0.8 and 25.0.15 on December 28, 2026, at 11 p.m. UTC. Until then, customers are being asked to perform the following steps - Consider taking internet-facing servers off the internet until the fix is applied. Check for signs of compromise Prepare the environment to upgrade on December 28, 2026. The indicators of compromise shared by PaperCut are below - Unknown administrators or user accounts Unexpected 

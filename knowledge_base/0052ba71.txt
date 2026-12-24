@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html
+
+l Agencies Go Offline The Australian Securities and Investments Commission (ASIC) has announced that it will suspend access to its online registers, portals, and transactional services from 5 p.m. on December 23, 2026, until 9 a.m. on January 4, 2027, ahead of the Christmas and New Year holidays. The idea is to take precautionary steps to "reduce its attack surface, reduce exposure to cyber threats and protect the information held by ASIC," it said. The Australian Signals Directorate (ASD

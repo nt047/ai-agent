@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html
+
+eek. The first wave identified so far dates back last month, when Guardio documented a campaign known as PaperCut in which attackers modified a shared checkout form hosted by Payway, a payment processor, to serve a skimmer on about 80 U.S. newspaper websites, including the Boston Herald, the Denver Post and the New York Daily News. Specifically, it adds a <script> tag pointing to a JavaScript loader hosted on GitHub that's delivered via jsDelivr. The loader is designed to retrieve a skimmer 

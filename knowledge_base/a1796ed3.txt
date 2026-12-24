@@ -1,0 +1,7 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
+
+Anthropic’s 222 Cryptography Research Results
+<p>Without fanfare or explanation, Anthropic created a <a href="https://github.com/anthropics/crypto-notes/tree/main/notes">Github repository</a> with 222 cryptography research papers. <a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/">Initial perusals</a> aren&#8217;t very positive:</p>
+<blockquote><p>Takeaway:</p>
+<p>AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly.</p>
+<p>What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, &#8220;public-key encryption from symmetric cryptography&#8221; repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reduc

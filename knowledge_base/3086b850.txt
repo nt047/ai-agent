@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+
+PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers
+PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.
+
+The software company said it has been made aware of "complex AI-generated multi-step attacks" that are being developed and used against NG/MF servers as part of "targeted exploitation" efforts, citing information
+PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedbac

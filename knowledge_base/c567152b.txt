@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+
+KFC Japan warns of data breach affecting up to 17.45 million customers
+KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]
+Just a moment... Enable JavaScript and cookies to continue
