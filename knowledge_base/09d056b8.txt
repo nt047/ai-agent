@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-3itl-nkp5-x7qb-tjbr
+# ORAS Go forwards registry credentials across registry redirects

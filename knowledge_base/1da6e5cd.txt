@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-77sc-tpib-rz4m-ofd3
+http.cookiejar.CookieJar deleted a stored cookie when a response carried an

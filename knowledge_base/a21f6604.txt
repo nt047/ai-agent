@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-yux5-acfb-2b2o-5hwv
+There was a regression in how FIPS algorithms were enforced for the hashlib module. Only users that are using OpenSSL…

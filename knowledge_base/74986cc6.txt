@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
+
+a single exploitation technique, the operator published a collection of purpose-built repositories to investigate different potential weaknesses in the model ingestion pipeline, including unsafe deserialization, internal service exposure, metadata access, and file validation." The discovered repositories span two accounts, "reyaelora7976" and "introvoyz041," with the latter having an established publishing history that stretches back to July 30, 2023. The other account was newly cr

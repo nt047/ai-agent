@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-hjni-yo2r-2qpv-jfh2
+Axios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the fetch adapter signal cleanup in…

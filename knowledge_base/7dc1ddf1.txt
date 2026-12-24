@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-rdhj-ikgc-zljd-g36n
+A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to…

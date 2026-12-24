@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html
+
+Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
+Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
+
+An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.
+Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question

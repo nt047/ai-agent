@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-6bfe-77zn-ojro-2ft4
+On Windows, the tarfile "tar" and "data" extraction filters did not reject member names or link targets that have a…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-426v-ogdd-7mlm-cvil
+grpc-gateway v2.28.0 is vulnerable to Incorrect Access Control. The application processes the X-HTTP-Method-Override…
