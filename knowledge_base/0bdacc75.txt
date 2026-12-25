@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+
+igure for downloads rather than running copies. No attacks on real installations had been publicly reported by publication time, though the advisory includes a working proof of concept. The flaw lies in the order in which Adminer does its work. It opens a connection to the database server that a visitor names before checking the login, and the password is checked only afterward, so a strong password does not block the attack. A NUL byte, a character that marks the end of a text string, placed 

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+
+4,995 websites for File Manager. At a high level, the attack is designed to find WordPress sites running vulnerable plugins, exploit weaknesses in how those plugins handle file uploads, and use them to gain a foothold and deploy a web shell named Alfa Team for persistent remote access. In the final stage, details of the compromised site are sent to the operator through Telegram. According to data from Censys, the attacker managed to successfully establish a web shell on six websites as

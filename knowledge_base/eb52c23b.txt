@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+
+nt or system is compromised. The exchange has not explained how the bug was used or released any technical details of the failure. On-chain trackers began flagging unusual withdrawals hours before the company spoke. An analyst posting as MLM Onchain wrote in a public post that one entity withdrew about $80 million from Coinbase over a few hours, mostly in the stablecoin USDC, and swapped it for roughly 38,000 ether and 18.7 million DAI, another stablecoin. In an earl
