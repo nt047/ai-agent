@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-k6ku-7wek-l2vq-et6a
+The deprecated functions ns_printrrf, ns_printrr and fp_nquery in the GNU C Library version 2.0.1 to version 2.43 fail…

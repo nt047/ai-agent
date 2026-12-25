@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-cg2d-cdd2-tkjp-2puc
+The strncasecmp function in the GNU C Library 2.24 and later optimized for the Power8 architecture may read one byte…

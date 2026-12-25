@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-p7kn-iy4e-mlwz-gkc6
+domutils 1.0.0 before 4.1.0 contains an uncontrolled recursion vulnerability in findOne(), existsOne() and…

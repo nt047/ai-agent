@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: MAL-2026-22355
+Malicious code in swiftfetch (PyPI)

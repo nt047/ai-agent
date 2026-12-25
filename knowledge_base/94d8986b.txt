@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ohsx-vqtr-whrx-5djz
+For HTTP/1 servers, when MaxBytesReader's limit is exceeded, "Connection: close" header is automatically set without…

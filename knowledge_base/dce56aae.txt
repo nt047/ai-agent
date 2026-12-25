@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-bdsg-eipv-snzk-5fv4
+The deprecated functions ns_printrrf, ns_printrr and fp_nquery in the GNU C Library version 2.2 and newer fail to…

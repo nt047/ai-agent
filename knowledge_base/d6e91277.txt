@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-qb7l-gboa-hvvl-niqu
+domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that allows remote attackers to…

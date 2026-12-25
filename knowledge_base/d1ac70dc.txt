@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+
+Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
+Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
+Just a moment... Enable JavaScript and cookies to continue

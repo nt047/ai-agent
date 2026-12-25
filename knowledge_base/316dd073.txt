@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-uwxd-vmgj-b7do-e4gt
+Calling wordexp with WRDE_APPEND in the GNU C Library version 2.0 to version 2.43 can cause the interface to return…

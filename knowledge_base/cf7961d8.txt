@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-5fzr-igmr-qdjg-rw4i
+Helm through 4.2.3, fixed in commit ba6c9a2, contains a denial of service vulnerability in the Files.Lines template…

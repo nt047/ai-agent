@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+
+rity and Infrastructure Security Agency (CISA) in August 2020. Delivered via phishing emails through documents that masquerade as job offers and postings, the malware serves as a full-featured backdoor that contacts an external server to conduct system reconnaissance, file and process management, keylogging, clipboard and credential theft, and arbitrary code execution. The exact initial access vector used in the intrusion is unknown. That mechanism is used to launch malici

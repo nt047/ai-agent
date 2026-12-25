@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-vith-ptvx-mj5r-xo3t
+Improper TLS hostname verification vulnerability in Apache HttpComponents Client 5.4 or…

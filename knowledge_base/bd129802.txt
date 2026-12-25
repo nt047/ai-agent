@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+
+ember 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that tracks wolfSSL fixes by CVE would not learn that client authentication was affected. Agarwal described the three bypasses in a disclosure post to the oss-security mailing list, with results from nginx 1.28.1 built against wolfSSL and configured with ssl_veri
