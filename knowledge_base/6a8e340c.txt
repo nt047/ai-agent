@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-47pq-nglv-ofzc-q4z6
+Permitted subtree name constraints for DNS names were accepted for certificates asserting a wildcard name.

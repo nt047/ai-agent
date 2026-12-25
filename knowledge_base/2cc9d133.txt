@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xvma-m62t-w3iy-aabl
+A vulnerability in Spring Expression Language (SpEL) evaluation logic allows for arbitrary zero-argument method…

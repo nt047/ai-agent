@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-mkry-cb3s-hyw6-d5ux
+wasmtime-wasi-http in Wasmtime before 36.0.16, 37.0.0 before 48.0.3, and 49.0.0 before 49.0.1 does not enforce the…

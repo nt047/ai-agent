@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-u7qs-4ovw-kasf-tagt
+rustls-webpki (the Rust webpki fork used by rustls) versions >= 0.101.0 and prior to 0.103.12 and 0.104.0-alpha.6…

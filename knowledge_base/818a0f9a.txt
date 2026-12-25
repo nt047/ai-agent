@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-rzhc-rpwa-whdn-ksgo
+An integer overflow vulnerability exists in the evaluation logic of the Spring Expression Language (SpEL). An attacker…

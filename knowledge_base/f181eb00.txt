@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-4as7-aere-7s2i-qtkd
+Cron-parser before 5.10.1 contains an unbounded memory allocation vulnerability in CronExpressionParser.parse() that…
