@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ajlo-x23m-7ofy-z5v4
+Improper handling of highly compressed data (data amplification) vulnerability in Apache Thrift Go bindings.

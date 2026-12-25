@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-c7a5-cobw-thcp-uief
+A validation flaw in the DNS SRV host discovery of the MongoDB Node.js driver may cause the driver to connect to a host…

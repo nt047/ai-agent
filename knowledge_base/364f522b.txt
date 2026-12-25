@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+
+cord. The owner's private key was not needed, he said. AirDrop treats the two cases differently. A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same Apple Account is accepted automatically, according to the company's own AirDrop documentation . A sender accepted as the owner gets that automatic path, and a contact's request still shows the normal prompt, the research found. The needed records are not hard 

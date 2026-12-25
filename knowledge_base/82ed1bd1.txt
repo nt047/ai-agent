@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-fusv-izoe-huim-lnkg
+Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If…

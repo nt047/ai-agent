@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+
+nown, but presumably is a stager that runs additional code." The implant was added in a commit on December 16, 2025, to address an issue reported by the author of the commit nearly a month before. Specifically, the bug fix ostensibly adds support for checking the hashes of anacron files, but conceals a backdoor in the new code within "readtab.c." "The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4 KB," Schaezlein explaine

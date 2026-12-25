@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+
+ndation project behind Temurin , confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its download API offline while it verifies its build systems and Temurin releases. Downloads and CI workflows that rely on the API may fail in the meantime, and there is no restoration timeline. Eclipse Temurin ran on 35% of the production Java services in Datadog's June sample, the largest share of any Java distribution it measured. One commit m

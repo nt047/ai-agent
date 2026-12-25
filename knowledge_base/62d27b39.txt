@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-5vjx-syjg-5dxk-7sq2
+Loop with unreachable exit condition ('infinite loop') vulnerability in Apache Thrift python bindings.

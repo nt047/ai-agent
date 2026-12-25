@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-w5si-gfdi-pu7i-csrb
+A WebFlux application running on the Jetty 12 Core reactive adapter serializes response cookies without the sameSite…
