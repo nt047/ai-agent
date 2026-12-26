@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+
+WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.
+
+According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a
+WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedback! Follow Us On Social

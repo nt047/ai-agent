@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+
+ure platforms in recent days. These attacks don't directly compromise the websites themselves. Rather, they hit open-source content delivery networks (CDNs) like jsDelivr, accessibility widgets, ad and analytics scripts, and rogue Google Tag Manager containers to deliver the skimmer malware. According to reports published by security researcher Matt Kirkland and Sansec, KghRtc has been observed changing third-party scripts hosted by Clarip, OneLink, NextBee
