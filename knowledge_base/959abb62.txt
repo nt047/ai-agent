@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xvh2-2opv-ggdn-zt7y
+A flaw was found in libdbus. When a system service uses libdbus as its D-Bus client library and makes a method call, a…

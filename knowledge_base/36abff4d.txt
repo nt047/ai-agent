@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-k2am-e4lw-t3hu-aqca
+Samba AD DC numeric attribute OIDs allow duplicate objectClass elements in an LDAP add request, allowing a domain…

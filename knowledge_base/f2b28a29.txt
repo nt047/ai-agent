@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-qvoy-q3wt-67pc-gzuz
+Heap overflow in the Heimdal KDC while decoding the transited field of a ticket. A crafted transited field in a ticket…

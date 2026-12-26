@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-t2pl-e5m5-6x54-5lcj
+A flaw was found in krb5. An authenticated remote attacker with key-setting administrative privileges can trigger an…

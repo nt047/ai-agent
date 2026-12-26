@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-xoqg-grgb-drq3-y7lg
+Samba AD DC frees a running search while it replaces extended DNs in a modify request. An LDAP modify request that…

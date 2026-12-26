@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-za3m-rfqc-k65i-2g4v
+OpenVPN version 2.4.0 through 2.7.9 allows adjacent-network attackers to cause a denial of service via a crafted UDP…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-3wha-wvva-6z6z-opdn
+A flaw was found in GStreamer where uncontrolled recursion in caps/value string parsing and in FLV AMF metadata parsing…
