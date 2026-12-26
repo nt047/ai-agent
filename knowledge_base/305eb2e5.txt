@@ -1,0 +1,3 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
+
+ns and assumptions. Deciding whether those definitions match real hardware, whether the assumptions hold up, and whether the bounds mean anything at real sizes is still design-level cryptographic judgment. Tags: AI , cryptography Posted on December 24, 2026 at 7:07 AM • 22 Comments Comments Sander • December 24, 2026 7:55 AM It makes sense. Anthropic isn’t really interested in “solving” a

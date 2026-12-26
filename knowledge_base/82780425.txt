@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ldwb-ahv2-bbd2-jyyz
+The nscd service in the GNU C Library 2.3.4 onwards may crash due to a

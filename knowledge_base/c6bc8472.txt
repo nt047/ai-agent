@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-tpvx-nwqp-wopd-kgvp
+A stack-based buffer overflow in the dynamic loader (ld.so) of the GNU C Library (glibc) versions 2.14 through 2.44…

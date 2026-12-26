@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-scpy-jabx-t27j-sssi
+- samba 2:4.25.4+dfsg-1

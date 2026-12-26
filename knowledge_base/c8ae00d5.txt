@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-klwu-uycp-etiw-tiol
+A time-of-check to time-of-use (TOCTOU) race condition in the dynamic loader (ld.so) of the GNU C Library (glibc)…

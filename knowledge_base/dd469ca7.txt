@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-f555-3uf7-lhsj-5ofu
+SQLite through 3.55.0 contains a use-after-free vulnerability in the FTS5 extension that allows attackers able to…

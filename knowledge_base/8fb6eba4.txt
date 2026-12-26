@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-m6ri-gloo-t4v5-fgff
+A flaw has been found in libsndfile up to 1.2.2. This affects the function caf_write_header of the file src/caf.c of…

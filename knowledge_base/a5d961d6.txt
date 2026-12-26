@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-cg3t-73sy-eftb-ext4
+- samba 2:4.25.4+dfsg-1

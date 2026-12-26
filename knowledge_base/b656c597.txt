@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+
+protocols," Nexi said in a statement earlier this week. In a follow-up statement shared on December 25, 2026, Nexi also emphasized that the incident impacted an "extremely limited number of transactions and customers." Specifically, it's estimated to have affected card data relating to approximately 42,000 transactions, which it said represents 0.0001% of the approximately 42 billion transactions processed annually by Nexi Group. "Nexi has already informed both the payment sch

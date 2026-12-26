@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-lzrv-4ilr-256f-jz6r
+Initializing the DNS stub resolver from an /etc/resolv.conf file, or a LOCALDOMAIN environment variable, whose search…
