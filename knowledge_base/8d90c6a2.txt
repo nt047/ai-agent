@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-quag-pwa2-k4up-jh5h
+- libyaml-tiny-perl 1.78-1 (bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157046)

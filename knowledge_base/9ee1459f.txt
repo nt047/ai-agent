@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-3r5d-olvs-v65r-rdsi
+When expanding paths that begin with a tilde (~) followed by a username, the internal parse_tilde function extracts the…

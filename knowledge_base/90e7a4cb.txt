@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ezbw-z7if-6c5t-d5vg
+The function `ext.NativeTypes(ParseStructTag("json"))` does not honour the `encoding/json` skip directive `json:"-"`…
