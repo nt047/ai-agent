@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-mpg5-wjer-caw2-htuy
+snappy-java through 1.1.10.8 contains a buffer overflow vulnerability in typed Snappy.uncompress*Array methods that…

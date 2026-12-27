@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-erqn-2g3z-evpr-7zdw
+ELRequestMatcher evaluates a provided SpEL expression against an unrestricted evaluation context that grants full…

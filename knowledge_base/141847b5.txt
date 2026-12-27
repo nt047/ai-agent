@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-h347-senc-tccn-xrgf
+Forward-reference completion for @JsonIdentityInfo object IDs in FasterXML jackson-databind performs a linear scan of…
