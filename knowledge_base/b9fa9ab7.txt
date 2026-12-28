@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+
+ttack, and any resulting code would run with the privileges of the broker process. In its security advisory , the project said a WS or WSS connector must be enabled and reachable for an attack to work, and that WebSocket transport is "disabled by default in the standard broker configuration." It credits security researcher Kimheng Lim, under the handle scarface, with the find. The shipped defaults have not always had the connector off. The 5.19.6 and 6.2.5 configurations define

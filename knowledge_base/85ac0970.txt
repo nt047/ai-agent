@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html
+
+ and a victim who does nothing more than open the file. The strict setting, called 'modelinestrict' and on by default, limits modelines to a fixed list of allowed options. Terminal key codes were never checked against that list, even though Vim's own documentation says they cannot be set from a modeline at all. A crafted file could therefore redefine what the bytes coming back from the terminal mean. When the terminal answers the editor's startup query for the cursor position, a 

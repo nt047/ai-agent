@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+
+ted users to revoke and replace any credentials or secrets that may have been stored in an affected sandbox, and to check their accounts for unusual activity. The company said yesterday that it contained the access within hours, revoked the stolen credentials, and shut down every affected sandbox. It described the credentials as "system credentials," in comments carried in an AFP report , translated from French, and did not identify the systems they belonged to. The customer's email does n

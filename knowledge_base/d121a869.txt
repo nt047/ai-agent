@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+
+PHP configuration text that CentOS Stream ships. Fedora, AlmaLinux and Rocky Linux 10 were not run, and neither were plugins or the older releases in the affected range. The number of exposed sites is unknown, and the report makes no claim of command execution. The 9.8 score treats the vulnerable configuration as a given. If the configuration is counted as an extra hurdle instead, the advisory gives 8.1. Three setups blocked the attack in the same lab: nginx with a file check, PHP-FPM with

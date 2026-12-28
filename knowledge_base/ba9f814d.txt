@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
+
+had been reported as of the latest checks, which cover the vendor's own firewall logs and one security firm's customer telemetry rather than self-hosted servers at large. The shutdown does not protect customers who run HaloPSA on their own servers. They had no fixed version available as of the vendor's latest update, and the vendor advised them to block the affected endpoints at the firewall or take the server down. Security researcher Sean Bales published the chain, which he calls Halo2Shell.
