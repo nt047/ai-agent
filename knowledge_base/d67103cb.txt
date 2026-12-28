@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html
+
+graphy," Google DeepMind said in a statement. The tech giant said it expects these additional guardrails to affect only a limited number of requests, while ensuring "uninterrupted access to Gemini" for defensive security, education, and the broader research community. Google noted that defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to protect their software with cryptographic libraries, as well as to condu

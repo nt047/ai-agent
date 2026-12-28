@@ -1,0 +1,9 @@
+المصدر: https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html
+
+Backdoor in Debian Linux
+<p>Google just discovered a <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">backdoor</a> in Debian Linux:</p>
+<blockquote><p>During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.</p>
+<p>This backdoor was added in<br />
+<a href="https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb">https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb</a><br />
+to fix <a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956">https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956</a>, a bug<br />
+reported by the author of the commit. The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code...

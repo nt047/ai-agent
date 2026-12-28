@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
+
+HaloPSA urges self-hosted users to go offline amid zero-day attacks
+Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]
+Just a moment... Enable JavaScript and cookies to continue

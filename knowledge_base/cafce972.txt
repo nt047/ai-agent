@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/
+
+Anthropic removes Claude app system scanner after privacy backlash
+Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]
+Just a moment... Enable JavaScript and cookies to continue

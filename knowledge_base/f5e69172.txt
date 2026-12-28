@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+
+Mistral AI discloses breach, asks users to rotate credentials
+Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]
+Just a moment... Enable JavaScript and cookies to continue

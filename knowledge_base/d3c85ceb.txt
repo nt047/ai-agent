@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html
+
+Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic
+Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.
+
+To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security
+Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedback! 

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html
+
+ reviews and approves it with two-factor authentication before it's publicly available. "The publisher approved raster-decode and raster-svg within four minutes, but not raster-run. npm serves only this placeholder for it," SafeDep added. "Staging does not protect anyone here, because the attacker is the person who approves the release. The attacker can keep the launcher uploaded and ready. Until the attacker approves it, scanners and researchers can read only the two packa

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
+
+eving their objectives," security researcher Priti More said. In the campaign detected by Broadcom, the attacker is said to have leveraged three different methods to get hold of the credentials - A server-side request forgery (SSRF) attack against the Amazon Web Services (AWS) instance metadata service to obtain cloud credentials and potentially access resources in the organization's cloud environment. Python code injection through MCP tool endpoints to access environment variables on
