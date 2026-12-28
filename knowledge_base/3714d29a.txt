@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-e6ib-6n53-sj2g-othz
+A trusted template author may have previously written a valid template wherein the use of the 'yield' keyword would not…

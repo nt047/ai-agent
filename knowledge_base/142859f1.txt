@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-qjpw-3syr-nhio-gvu6
+Historically, we have been rather lax about malformed framing-related headers in our HTTP/2 implementation, as they…

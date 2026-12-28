@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-cihn-3g4t-cp5z-qua7
+GNU cpio 2.14 through 2.15 contains a link following vulnerability in copy-in mode with --no-absolute-filenames that…

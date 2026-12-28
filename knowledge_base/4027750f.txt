@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-j6ch-ccun-co4e-7eck
+Multiple ECH outer extension references are not permitted under RFC 9849; previously, a client could send a…

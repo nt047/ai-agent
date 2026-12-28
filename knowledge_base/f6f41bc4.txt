@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-dokw-venv-ot67-62an
+less 669 before 715, when built with stdckdint.h, contains an integer overflow vulnerability in ansi_step2() in line.c…

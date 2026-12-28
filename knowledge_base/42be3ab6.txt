@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-fsfc-ghfa-ynwu-53ic
+When an HTTP server handler sends a 2xx response to an HTTP/1 CONNECT request and returns without hijacking the…

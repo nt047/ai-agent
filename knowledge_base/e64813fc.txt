@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-5opg-7tal-wvls-clsg
+When http.Transport sends an HTTP/1 CONNECT request with a non-empty Request.Body, it writes the body directly to the…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-upr4-e4ke-cgqk-lv53
+When a JavaScript template literal contains consecutive expressions, the context tracking state was not properly reset…
