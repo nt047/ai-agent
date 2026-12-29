@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
+
+flaw, CVE-2026-139281, are not covered against the new one. Each flaw has its own patch, and installing one does not fix the other. The bug entered the mainline kernel in version 3.13 in January 2014, and the vulnerable code was also carried into the older 3.10.23 and 3.12.4 releases. The kernel fix , based on a patch from Ikotas researcher Ryosuke Iwahashi, first appears in these releases: 6.6 series: 6.6.166 6.12 series: 6.12.123 6.18 series: 6.18.69 7.3 series: 7.3.10 7.4 and later: i

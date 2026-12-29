@@ -1,0 +1,9 @@
+المصدر: https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
+
+Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
+Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.
+
+The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.
+
+It has been described as a shortcoming arising from the use of unvalidated external
+Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a qu

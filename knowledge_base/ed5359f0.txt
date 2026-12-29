@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+
+Google confirms hackers stole Gemini 4 AI model code in breach
+Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]
+Just a moment... Enable JavaScript and cookies to continue

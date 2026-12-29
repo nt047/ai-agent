@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+
+vement, or unauthorized access to customer, user, or training data. It did not disclose the precise nature of the flaw. Google also stressed that it found no evidence that the threat actor accessed other models, including its unreleased, next-generation offerings. The company is working with law enforcement to investigate the breach further. The incident, it added, is part of a broader number of attempts to access, distill, or exfiltrate code of artificial intellige

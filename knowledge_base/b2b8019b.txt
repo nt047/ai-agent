@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
+
+itself after the deadline, without further notice. The shared notification adds that it may intervene sooner if it detects signs of active exploitation. netcup's security notice , posted on Monday, describes the measure only as a security update and makes no mention of any attack or breach. At the time of writing, it still listed the work as in progress. The reason a reboot does not help is that the fix sits on the host, not inside the customer's system. Each virtual server runs a

@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/
+
+Red Hat takes Ansible Galaxy offline following security breach
+Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]
+Just a moment... Enable JavaScript and cookies to continue

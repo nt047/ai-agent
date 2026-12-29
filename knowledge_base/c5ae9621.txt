@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
+
+letting the attacker instantiate objects of arbitrary classes," Livewire said in an advisory. "Using classes that ship with Laravel, this can expose the application's APP_KEY and configuration, read database records, and execute arbitrary PHP code on the server." An application is impacted if an attacker can reach any Livewire component that uses the WithPagination trait , including components behind open registration. The WithPagination trait enables pagination without full-page reloads
