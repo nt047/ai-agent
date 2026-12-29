@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-5iam-y4iy-4w4p-fp4k
+In Eclipse Parsson published Maven Central artifacts before version 1.1.8, the JSON parser did not enforce a default…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-h33h-yye4-m46j-xrkn
+JJWT through 0.13.0 contains an unbounded decompression vulnerability in DefaultJwtParser that allows unauthenticated…

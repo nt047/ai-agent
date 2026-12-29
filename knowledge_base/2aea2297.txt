@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-fpnq-skld-s6ku-akdz
+The gettext family of functions in the GNU C Library version 2.0 and later accept LANGUAGE environment variable entries…

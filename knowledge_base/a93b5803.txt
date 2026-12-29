@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-fjzu-qych-ztna-lpli
+NumberInput.looksLikeValidNumber() in FasterXML jackson-core pre-validates "stringified numbers" with two regular…

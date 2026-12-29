@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/
+
+Blackboard confirms security breach behind global LMS outage
+Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]
+Just a moment... Enable JavaScript and cookies to continue

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-q3d6-t4ob-nmmm-ve2m
+MariaDB Connector/J is used to connect applications developed in Java to MariaDB and MySQL databases. Prior to 2.7.14…
