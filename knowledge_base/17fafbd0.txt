@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
+
+ver ask for credentials," security researchers Yotam Perkal and Avishai Gonen said. As a result, successful exploitation of the flaw could allow an attacker to obtain a shell or access to files on the server. Given that an MCP server exposes tools like "run_command" or "run_script," an attacker could leverage this behavior, coupled with the lack of authentication, to remotely execute commands. To make matters worse, npm packages related to UI-TARS still ship a vulnerable v

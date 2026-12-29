@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
+
+ess on HaloPSA servers and gives the ability to run commands on the Windows server. Details of the flaw were made public by an independent security researcher Sean Bales, prompting the company to shut down its hosted platform on Sunday to secure customers as a precautionary measure. All hosted instances have since been patched and brought back online. "From an unauthenticated perspective, this gets you Admin API keys, resets the Admin Password (so you can login), and gets you a sh

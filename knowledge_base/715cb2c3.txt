@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html
+
+ Google Play is blocked where they live. The developers have moved their Google Play uploads to a new key. That change covers Play submissions only. Google Play rejected a test bundle signed with the old key. The developers wrote that the signing change was merged last week, and since last Wednesday, Play has accepted their uploads only under the replacement key. A beta released the next day carried the new build setup. That reset does not touch what Play users already run. Apps deli

@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html
+
+PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution
+PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.
+
+The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not
+PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or le

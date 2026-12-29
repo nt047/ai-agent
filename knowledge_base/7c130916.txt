@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html
+
+encrypted values included. In response, the company revoked the attacker's access, blocked their network addresses, isolated the affected servers for forensic analysis, rebuilt the service on new servers, patched the vulnerable component, and replaced the credentials, keys, and certificates it manages itself. The secrets customers configured themselves are a different matter: replacing those falls to the customers. What Cloud Customers Should Do The company's incident notice asks every cloud c

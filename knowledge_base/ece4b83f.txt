@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/
+
+Citrix discloses breach, urges customers to rotate credentials
+Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]
+Just a moment... Enable JavaScript and cookies to continue
