@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html
+
+te access, including via hidden browser sessions (HVNC). Apple has since revoked the developer ID following responsible disclosure. According to the Apple device management company, the certificate became valid on December 7, 2026, 11 days before the loader was first submitted to the VirusTotal platform. The starting point of the attack chain is a ClickFix lure that users are tricked into running on their Mac Terminal app, in this case, a curl command that retrieves the loader fro

@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
+
+Apache Software Foundation discloses breach, resets credentials
+The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]
+Just a moment... Enable JavaScript and cookies to continue

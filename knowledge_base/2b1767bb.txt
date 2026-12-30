@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/
+
+Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes
+An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]
+Just a moment... Enable JavaScript and cookies to continue

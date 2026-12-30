@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
+
+rned a valid session cookie within an eight-second run," SOCRadar said, which identified a working directory publicly accessible over the internet that exposed the operator's scan results, exploit scripts, logs, and a self-written report. "The first scan started at 06:45 UTC. By 07:03, the operator had checked every target for several flaws, taken sessions from 94 endpoints, started planting a root payload, and saved a finished report in Russian." The majority of the vulnerable endpoint
