@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html
+
+Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos
+An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.
+
+The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,
+Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a 

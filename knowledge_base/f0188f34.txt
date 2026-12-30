@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+
+ believe any ASF project's source code or releases were affected," the notice says. The security notice does not say whether any data was copied, whether any exposed credentials have been used elsewhere, or who was behind the access. The Syncope project rates the flaw important, and CISA-ADP scored it 7.2 on the CVSS scale in the NVD listing . That score assumes an attacker who already holds administrator access, which is what the demo handed out. Three release branches are affecte
