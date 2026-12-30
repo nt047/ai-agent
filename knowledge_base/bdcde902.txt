@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: V8-FRESHNESS
+Outdated dependency on V8 found (see details)

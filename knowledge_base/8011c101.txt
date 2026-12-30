@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-rrlq-4qky-onrc-e33w
+oras-go is a Go library for managing OCI artifacts. Prior to 2.6.1, resolveWritePath() in content/file/file.go uses a…

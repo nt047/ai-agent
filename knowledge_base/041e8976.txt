@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-nrvg-rgkx-ls44-wtio
+sigstore-go is a Go library for Sigstore signing and verification. Prior to 1.2.0, a verifier configured with…

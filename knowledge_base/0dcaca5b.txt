@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
+
+PaperCut patches seven flaws exploited in zero-day attacks
+PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]
+Just a moment... Enable JavaScript and cookies to continue
