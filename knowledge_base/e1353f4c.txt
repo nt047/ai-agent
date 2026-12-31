@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html
+
+b 'authorized,'" Lupovis told The Hacker News. "We obtained the crew's working files (scripts, logs, and the API replies it saved) from 85.193.68[.]77." Halo2Shell, disclosed by security researcher Sean Bales on December 28, 2026, refers to an unauthenticated exploit chain against HaloPSA that grants administrator access and the ability to run commands on the Windows server. It's tracked under the CVE identifier CVE-2026-160777 (CVSS v4 score: 9.3) The crew's activity aga

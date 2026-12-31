@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/
+
+NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography
+The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]
+Just a moment... Enable JavaScript and cookies to continue

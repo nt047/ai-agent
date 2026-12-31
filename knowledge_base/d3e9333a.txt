@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html
+
+e frameworks that incorporate the agency's guidance. The revised transition schedule , announced yesterday, applies to every elliptic curve smaller than 384 bits. Its statuses and dates supersede the agency's earlier transition guidance. Effective date Status under the schedule Now Curves under 384 bits, including P-256 and Ed25519, are deprecated. Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed. After December 31, 2027 The smaller curv

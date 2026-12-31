@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html
+
+NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries
+The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.
+
+Deprecation means the agency now advises moving off the two
+NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedback! 

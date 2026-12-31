@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-wdim-f5vb-uqjz-zfwe
+ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, a…
