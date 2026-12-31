@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+
+specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. CVE-2026-13403 (CVSS score: 10.0) - A server-side request forgery vulnerability in an unauthenticated PDF generation endpoint that could allow an unauthenticated remote attacker to supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. According to CISA, CVE-2026-107101 can be c
