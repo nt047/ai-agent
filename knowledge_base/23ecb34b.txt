@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+
+to modify user network configurations, including adding unauthorized devices to a user's ZeroTier network. "We cannot confirm whether these keys were accessed and we have no evidence of this occurring," ZeroTier said in an update posted this week. "We are monitoring for indicators of this activity." ZeroTier also confirmed that the below products and services are not affected - ZeroTier-hosted root servers Self-hosted controllers ZeroTier One software and protocol ZeroTier Quantum

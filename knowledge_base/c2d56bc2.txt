@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
+
+ured such that every pull request to a repository can trigger a build and test pipeline, or deploy merged pull requests to production. The Microsoft-owned subsidiary did not reveal any specifics about the nature of the security flaw, but noted that it was in the "control plane" and did not require any user action. On its status page , GitHub flagged two incidents on December 30, 2026, both of which have since been marked as resolved - Run start delays for self-hosted, larger, and s
