@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ouhf-u56w-6rbo-t4hz
+All versions of `markdown` are vulnerable to Regular Expression Denial of Service (ReDoS). The `markdown.toHTML()`…

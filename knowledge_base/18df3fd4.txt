@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-vsse-xug5-db7m-74fj
+Handlebars provides the power necessary to let users build semantic templates. From 4.0.0 until 4.7.10…

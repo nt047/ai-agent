@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-txhf-4qsq-6ncv-i53w
+Versions of `handlebars` prior to 4.0.14 are vulnerable to Prototype Pollution. Templates may alter an Objects'…

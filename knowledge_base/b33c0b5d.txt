@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-v447-muy7-cf3e-kjbp
+Versions of handlebars prior to 4.3.0 are vulnerable to Prototype Pollution leading to Remote Code Execution. Templates…

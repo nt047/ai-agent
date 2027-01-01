@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-pb6s-lque-nter-srj5
+Uncontrolled Recursion vulnerability in Apache Thrift Node.js bindings

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-uht7-ezbo-xlxw-fdup
+The library does not properly escape attribute values making XSS exploits possible.

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
+
+k Cost About 230,000 TAO The Opentensor Foundation has disclosed that decentralized AI network Bittensor suffered a security incident when unknown threat actors exploited a flaw in RISC Zero ( GHSA-2hwm-f3w3-mqh4 ), a third-party post-quantum migration library used to verify wallet ownership during migration, to take control of six Bittensor accounts and transfer approximately 229,000 TAO (worth about $36 million) out of five of them. Roughly 91,000 TAO has been recovered. "The att

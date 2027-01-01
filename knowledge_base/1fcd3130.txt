@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-yacw-b3ky-57rk-4acj
+Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects…

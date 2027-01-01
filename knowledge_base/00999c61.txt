@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+
+'s currently not known how many users are affected by the breach, but Zapier said the exposure of credentials depends on its configuration. Users should consider them as potentially exposed if API keys, bearer tokens, authorization headers, or passwords in Webhooks steps, Code by Zapier steps (including the StoreClient utility), or URLs have been entered directly into Zap configurations rather than using Zapier's secure credential storage functionality. "This is not a recommended

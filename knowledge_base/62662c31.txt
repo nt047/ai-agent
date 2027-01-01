@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-o5y6-cwgg-kcnv-qevx
+Versions of the npm CLI prior to 6.13.3 are vulnerable to an Arbitrary File Write. It fails to prevent access to…

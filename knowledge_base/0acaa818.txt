@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ojc3-qfoo-5zhs-k422
+The primary npm registry has, since late, used HTTP bearer tokens to authenticate requests from the npm command-line…

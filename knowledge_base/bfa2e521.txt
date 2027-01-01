@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-t5pj-pbji-4elu-x6qd
+view_component is a framework for building reusable, testable, and encapsulated view components in Ruby on Rails. From…

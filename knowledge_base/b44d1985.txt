@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
+
+tion, reset administrator passwords, and delete tickets." The development comes as the British software company acknowledged that it has detected exploitation of the flaw against some unpatched self-hosted instances of the Professional Services Automation (PSA) platform, urging self-hosted customers to take their instance offline and update to versions 2.250.115 (stable) and 2.264.9 (beta). Earlier this week, threat intelligence firm Lupovis also said it observed a threat acto
