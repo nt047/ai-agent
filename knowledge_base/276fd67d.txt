@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-7hgh-mbvp-6vhz-445v
+Astral ended maintenance of `astral-tokio-tar` on November 3, 2026.

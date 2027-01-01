@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-rrle-5rp3-ifyh-fys3
+A vulnerability was detected in PrefectHQ prefect up to 3.6.21. This impacts the function endswith of the file…

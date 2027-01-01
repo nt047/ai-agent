@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-zlkk-3zrw-epki-mecc
+A flaw has been found in PrefectHQ prefect up to 3.6.13. Affected is an unknown function of the file /api/events/in of…

@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-khiy-f3m7-23j2-zys5
+DOMPurify before 3.4.17 contains a cross-site scripting vulnerability that allows attackers to keep event handlers…

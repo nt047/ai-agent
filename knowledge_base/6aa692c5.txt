@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-oncs-dg2b-lqqq-qafw
+DOMPurify 3.0.0 before 3.4.9 does not reset the retained Trusted Types policy when clearConfig() is called, so a…

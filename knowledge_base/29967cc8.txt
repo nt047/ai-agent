@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-sunl-wiqz-l3ag-z5cb
+A vulnerability in the `GitHubRepository` block of the `prefect-github` integration in Prefect version 3.6.18 allows an…

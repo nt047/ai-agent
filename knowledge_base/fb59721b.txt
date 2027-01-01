@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-eoqn-mpkq-4cju-2lie
+DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.5.0, DOMPurify.sanitize()…

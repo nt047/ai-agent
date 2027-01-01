@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-cnoc-myj2-gfya-gxvj
+Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple…

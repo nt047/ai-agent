@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: DHI-ewis-xw77-mh2l-rw4d
+DOMPurify before 3.4.11 fails to clone the ALLOWED_ATTR allowlist when setConfig() is used with an…
