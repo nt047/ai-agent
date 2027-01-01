@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
+
+ year. A test scheduled once a year cannot close a gap that is measured in weeks on the defender's side and in negative days on the attacker's. If 2026 was the year organizations adopted AI pentesting, 2027 is the year they find out whether it holds up when it runs unattended against live production environments. The security teams that come out ahead will be the ones that pair capable AI with clear rules of engagement, an evidence standard for every finding, and a remediation w

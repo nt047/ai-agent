@@ -1,0 +1,7 @@
+المصدر: https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+
+ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates
+ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.
+
+The cybersecurity company blamed the incident on an internal red team exercise and
+ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates --> #1 Trusted Cybersecurity News Platform Followed by 5.80+ million      Get Updates Home Newsletter Webinars Home Threat Intelligence Vulnerabilities Cyber Attacks Webinars Expert Insights Awards    Resources Webinars Awards Free eBooks About Site About THN Jobs Advertise with us Contact/Tip Us  Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/

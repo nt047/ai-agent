@@ -1,0 +1,5 @@
+المصدر: https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
+
+New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies
+A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]
+Just a moment... Enable JavaScript and cookies to continue
