@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RLSA-2026:120563
+Important: nodejs26 security, bug fix, and enhancement update

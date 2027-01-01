@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RLSA-2026:119869
+Important: crun security update

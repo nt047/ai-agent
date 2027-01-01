@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RLSA-2026:119878
+Important: grub2 security update

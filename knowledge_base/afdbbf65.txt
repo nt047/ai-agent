@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RLSA-2026:119902
+Important: httpd security, bug fix, and enhancement update

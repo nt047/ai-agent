@@ -1,0 +1,4 @@
+المصدر: CVE Database
+
+CVE: RLSA-2026:119886
+Important: samba security update
