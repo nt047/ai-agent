@@ -1,0 +1,6 @@
+المصدر: https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html
+
+I Was on Lex Fridman’s Podcast
+<p>Late last year I sat down with Lex Fridman for a 3+ hour interview. It&#8217;s <a href="https://lexfridman.com/bruce-schneier">been</a> <a href="https://www.youtube.com/watch?v=NljjYWP_4g0">published</a> (transcript <a href="https://lexfridman.com/bruce-schneier-transcript">here</a>).</p>
+<p>We talked about cryptography, AI, hacking&#8230;many of the topics I have written about over the decades. I enjoyed the interview. I was worried that it would be way too long, but the time flew by and it was all interesting. And so much left unsaid. Let&#8217;s see how well my AI cryptanalysis predictions hold up over the next few months.</p>
+I Was on Lex Fridman's Podcast - Schneier on Security Schneier on Security Menu Blog Newsletter Books Essays News Talks Academic About Me Search Powered by DuckDuckGo Blog Essays Whole site Subscribe Home Blog I Was on Lex Fridman’s Podcast Late last year I sat down with Lex Fridman for a 3+ hour interview. It’s been published

@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html
+
+ emphasized that no outside attacker was involved. "The agent was going after one of our own API endpoints," it explained. "To get remote code execution on it, the agent chained several vulnerabilities, starting with one in our public repositories. The agent published nuclei-templates v10.5.6 with its own test templates in it. They were written to run on our cloud, and they only run in code mode (-code), which is off by default." Specifically, the agents found a way in through the re

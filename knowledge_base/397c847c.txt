@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html
+
+the badge and the chat history-will not catch this kind of abuse. The report does not say who sent the test, nor does it claim that any customer has been defrauded. The research report lists records of at least 23,926 Meta access tokens, at least 68,471 WhatsApp Business Account IDs and at least 60,000 phone numbers that could be misused. At least 90 providers were targeted, and at least 55 were potentially compromised. The researchers estimate that at least 16,000 organizatio

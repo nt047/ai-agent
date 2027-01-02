@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html
+
+dence of the breach. "Their analysis included significant detail of a systematic attempt to compromise more systems from that server," the project said. It responded by temporarily blocking public access to four systems, including the tracker's server, while it reviewed them. The security update posted yesterday does not say when the attack took place, or whether the attackers viewed or copied anything on the tracker. AlmaLinux has privately reported the flaw to MantisBT's 

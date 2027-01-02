@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html
+
+s," it said, adding that hosted Alby Hub instances were affected and that services had been shut down. Automated monitors had flagged the company's account dashboard, APIs, and relay as unreachable in the hours leading up to it. The theft itself was confirmed at 10:55 a.m. UTC in a follow-up post on Nostr, which asked Alby Cloud customers to write to support@getalby.com, promised direct contact for affected users, and warned everyone never to share a seed phrase or password. A wallet
