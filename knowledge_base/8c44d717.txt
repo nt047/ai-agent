@@ -1,0 +1,3 @@
+المصدر: https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html
+
+d attacks and tweaked it at least 449 times over the next two days. That said, the exploit is unreliable in its current form, although it's unlikely to stay that way for long. "The attackers did not wait for a finished exploit," iVerify said. "They are building it on live infrastructure, testing unfinished code on real visitors and using reports from their phones to learn what works." Attacks like this play out when unsuspecting users visit a normal-but-hacked website from a device run

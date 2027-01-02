@@ -1,0 +1,3 @@
+المصدر: https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html
+
+nuary 1, 2027 10:50 PM One detail in Zoho’s incident notice caught my eye. A caller could know the exact invoice amount and renewal date. Those are two details a bookkeeper might reasonably ask for to check that the caller is genuine, and both could come from the same stolen record. That made me wonder about the callback number, too. If the vendor record was updated yesterday, does the person approving a bank change see the previous phone number or just th
